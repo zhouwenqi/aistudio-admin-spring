@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" fill="none">
+  <defs>
+    <radialGradient id="sv-bl-glow" cx="15%" cy="86%" r="65%">
+      <stop offset="0%" stop-color="#1f8a4c" stop-opacity="0.28" />
+      <stop offset="45%" stop-color="#6ee7b7" stop-opacity="0.20" />
+      <stop offset="78%" stop-color="#bbf7d0" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f2f9f4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sv-hill-back" x1="0" y1="210" x2="680" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#86efac" stop-opacity="0.32" />
+      <stop offset="65%" stop-color="#34d399" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#f2f9f4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sv-hill-front" x1="0" y1="270" x2="540" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15803d" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#22c55e" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#f2f9f4" stop-opacity="0" />
+    </linearGradient>
+    <mask id="sv-bl-mask">
+      <radialGradient id="sv-bl-mask-grad" cx="14%" cy="88%" r="76%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.76" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="900" height="420" fill="url(#sv-bl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#sv-bl-mask)">
+    <rect width="900" height="420" fill="url(#sv-bl-glow)" />
+
+    <!-- Rolling spring meadow hills -->
+    <path d="M0,210 C150,190 290,260 470,320 C590,360 720,385 840,420 L0,420 Z" fill="url(#sv-hill-back)" />
+    <path d="M0,275 C135,265 250,320 400,368 C500,398 580,410 660,420 L0,420 Z" fill="url(#sv-hill-front)" />
+
+    <!-- Unfurling fern stem & sprouting spring shoots -->
+    <path d="M44,420 C56,340 88,265 142,208" stroke="#15803d" stroke-opacity="0.32" stroke-width="2" fill="none" />
+    <path d="M142,208 C154,196 168,200 164,212 C160,222 148,220 148,212" stroke="#15803d" stroke-opacity="0.32" stroke-width="1.6" fill="none" />
+    <path d="M62,360 C92,340 122,344 138,364 C112,374 82,372 62,360 Z" fill="#22c55e" fill-opacity="0.28" />
+    <path d="M76,320 C46,294 26,296 14,316 C38,328 60,328 76,320 Z" fill="#4ade80" fill-opacity="0.30" />
+    <path d="M96,282 C126,262 156,266 172,284 C144,296 116,294 96,282 Z" fill="#16a34a" fill-opacity="0.26" />
+    <path d="M116,246 C86,222 64,224 52,244 C78,256 100,256 116,246 Z" fill="#4ade80" fill-opacity="0.28" />
+
+    <!-- Fresh two-leaf seedling sprouts on meadow ridge -->
+    <path d="M236,420 C238,370 248,332 264,300" stroke="#15803d" stroke-opacity="0.28" stroke-width="1.8" fill="none" />
+    <path d="M264,300 C242,280 218,284 210,304 C232,314 252,312 264,300 Z" fill="#22c55e" fill-opacity="0.28" />
+    <path d="M264,300 C286,278 312,282 320,302 C298,312 278,310 264,300 Z" fill="#86efac" fill-opacity="0.38" />
+
+    <!-- Delicate curved grass blades -->
+    <path d="M168,420 C172,372 190,336 210,316 C198,348 190,382 186,420 Z" fill="#15803d" fill-opacity="0.18" />
+    <path d="M326,420 C338,378 358,348 384,334 C368,360 354,388 344,420 Z" fill="#22c55e" fill-opacity="0.20" />
+
+    <!-- Morning dewdrop rings -->
+    <circle cx="118" cy="348" r="6" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2" fill="#ffffff" fill-opacity="0.18" />
+    <circle cx="294" cy="356" r="4.5" stroke="#ffffff" stroke-opacity="0.50" stroke-width="1" fill="#ffffff" fill-opacity="0.16" />
+    <circle cx="192" cy="264" r="3" fill="#ffffff" fill-opacity="0.58" />
+    <circle cx="364" cy="382" r="3.5" fill="#fef08a" fill-opacity="0.48" />
+  </g>
+</svg>

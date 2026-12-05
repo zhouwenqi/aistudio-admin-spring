@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="780" viewBox="0 0 760 780" fill="none">
+  <defs>
+    <radialGradient id="pr-cl-glow" cx="38%" cy="42%" r="54%">
+      <stop offset="0%" stop-color="#df6b8f" stop-opacity="0.22" />
+      <stop offset="46%" stop-color="#f2a7be" stop-opacity="0.14" />
+      <stop offset="78%" stop-color="#fadce5" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#fdf4f6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pr-cl-wave" x1="120" y1="60" x2="540" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2a7be" stop-opacity="0" />
+      <stop offset="35%" stop-color="#c94a72" stop-opacity="0.16" />
+      <stop offset="70%" stop-color="#ea8aa8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#fdf4f6" stop-opacity="0" />
+    </linearGradient>
+    <mask id="pr-cl-mask">
+      <radialGradient id="pr-cl-mask-grad" cx="40%" cy="44%" r="54%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="65%" stop-color="white" stop-opacity="0.68" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="760" height="780" fill="url(#pr-cl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#pr-cl-mask)">
+    <rect width="760" height="780" fill="url(#pr-cl-glow)" />
+    <path d="M110,40 C265,180 185,410 425,620 C515,700 620,730 700,760 L490,760 C270,630 140,420 120,210 Z" fill="url(#pr-cl-wave)" />
+    <path d="M210,110 C350,240 310,430 530,610 L420,660 C240,490 230,300 160,155 Z" fill="#f7cad7" fill-opacity="0.14" />
+    <g fill="#fff8fa">
+      <circle cx="290" cy="210" r="2.5" fill-opacity="0.45" />
+      <circle cx="345" cy="318" r="1.8" fill-opacity="0.55" />
+      <circle cx="240" cy="402" r="3.2" fill-opacity="0.32" />
+      <circle cx="405" cy="480" r="2.0" fill-opacity="0.45" />
+    </g>
+  </g>
+</svg>

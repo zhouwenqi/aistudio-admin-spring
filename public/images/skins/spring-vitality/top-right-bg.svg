@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" fill="none">
+  <defs>
+    <radialGradient id="sv-sun-glow" cx="84%" cy="10%" r="64%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.48" />
+      <stop offset="28%" stop-color="#86efac" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#34d399" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f2f9f4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sv-ray" x1="880" y1="0" x2="360" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef9c3" stop-opacity="0.45" />
+      <stop offset="45%" stop-color="#a7f3d0" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#f2f9f4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sv-leaf-1" x1="720" y1="0" x2="960" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#15803d" stop-opacity="0.34" />
+    </linearGradient>
+    <linearGradient id="sv-leaf-2" x1="640" y1="20" x2="940" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#86efac" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#1f8a4c" stop-opacity="0.24" />
+    </linearGradient>
+    <mask id="sv-tr-mask">
+      <radialGradient id="sv-tr-mask-grad" cx="82%" cy="14%" r="74%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="56%" stop-color="white" stop-opacity="0.80" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="960" height="400" fill="url(#sv-tr-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#sv-tr-mask)">
+    <rect width="960" height="400" fill="url(#sv-sun-glow)" />
+    <!-- Sunbeams fanning from upper-right morning sun -->
+    <polygon points="940,-10 730,0 320,310 470,350" fill="url(#sv-ray)" />
+    <polygon points="960,10 820,0 520,360 660,380" fill="url(#sv-ray)" />
+    <polygon points="960,40 900,10 740,380 860,390" fill="url(#sv-ray)" />
+
+    <!-- Hanging willow / botanical spring branch -->
+    <path d="M590,-10 C675,45 775,80 965,55" stroke="#1f8a4c" stroke-opacity="0.24" stroke-width="2" fill="none" />
+    <path d="M740,28 C780,75 820,128 860,195" stroke="#1f8a4c" stroke-opacity="0.18" stroke-width="1.5" fill="none" />
+    <path d="M845,42 C878,92 908,148 935,230" stroke="#1f8a4c" stroke-opacity="0.18" stroke-width="1.5" fill="none" />
+
+    <!-- Stylized botanical leaves along upper-right canopy -->
+    <path d="M720,0 C745,55 805,85 865,65 C830,22 775,2 720,0 Z" fill="url(#sv-leaf-1)" />
+    <path d="M808,35 C835,88 898,116 958,92 C924,48 866,28 808,35 Z" fill="url(#sv-leaf-2)" />
+    <path d="M640,8 C668,46 718,62 762,40 C732,12 686,2 640,8 Z" fill="url(#sv-leaf-2)" />
+    <path d="M848,108 C862,158 906,192 958,184 C936,138 896,108 848,108 Z" fill="url(#sv-leaf-1)" />
+    <path d="M768,94 C775,134 806,166 846,166 C834,126 804,98 768,94 Z" fill="url(#sv-leaf-2)" />
+    <path d="M895,182 C904,224 934,254 965,258 C954,216 928,188 895,182 Z" fill="url(#sv-leaf-2)" />
+
+    <!-- Leaf center veins -->
+    <path d="M725,4 C772,30 818,48 860,63" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" />
+    <path d="M812,38 C860,64 906,78 952,90" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1" />
+
+    <!-- Drifting dandelion seeds & sunlit pollen dew -->
+    <g stroke="#15803d" stroke-opacity="0.28" stroke-width="1">
+      <line x1="686" y1="126" x2="696" y2="144" />
+      <path d="M679,122 L686,126 L691,119 M682,118 L686,126" fill="none" />
+      <line x1="612" y1="88" x2="620" y2="104" />
+      <path d="M606,84 L612,88 L617,82" fill="none" />
+    </g>
+    <g fill="#ffffff">
+      <circle cx="776" cy="48" r="2.8" fill-opacity="0.65" />
+      <circle cx="882" cy="74" r="3.6" fill-opacity="0.50" />
+      <circle cx="916" cy="142" r="2.2" fill-opacity="0.68" />
+      <circle cx="722" cy="108" r="2.0" fill-opacity="0.55" />
+      <circle cx="654" cy="64" r="1.6" fill-opacity="0.60" />
+      <circle cx="834" cy="134" r="4.2" fill-opacity="0.32" />
+    </g>
+  </g>
+</svg>

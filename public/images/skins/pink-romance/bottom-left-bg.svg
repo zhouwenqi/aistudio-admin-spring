@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" fill="none">
+  <defs>
+    <radialGradient id="pr-bl-glow" cx="16%" cy="86%" r="65%">
+      <stop offset="0%" stop-color="#c94a72" stop-opacity="0.28" />
+      <stop offset="44%" stop-color="#eb8fab" stop-opacity="0.20" />
+      <stop offset="76%" stop-color="#f8ceda" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#fdf4f6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pr-bl-ribbon-1" x1="0" y1="135" x2="720" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a83459" stop-opacity="0.22" />
+      <stop offset="52%" stop-color="#df6b8f" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#f8ceda" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pr-bl-ribbon-2" x1="0" y1="220" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c94a72" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#f2a7be" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#fdf4f6" stop-opacity="0" />
+    </linearGradient>
+    <mask id="pr-bl-mask">
+      <radialGradient id="pr-bl-mask-grad" cx="15%" cy="88%" r="75%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.72" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="880" height="400" fill="url(#pr-bl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#pr-bl-mask)">
+    <rect width="880" height="400" fill="url(#pr-bl-glow)" />
+    <path d="M0,155 C210,235 425,255 725,400 L0,400 Z" fill="url(#pr-bl-ribbon-1)" />
+    <path d="M0,238 C192,295 365,315 595,400 L0,400 Z" fill="url(#pr-bl-ribbon-2)" />
+    <path d="M0,92 C145,208 315,275 515,400 L295,400 C162,315 65,245 0,162 Z" fill="#f2a7be" fill-opacity="0.14" />
+    <g fill="#fff8fa">
+      <circle cx="68" cy="312" r="2.6" fill-opacity="0.52" />
+      <circle cx="122" cy="282" r="1.5" fill-opacity="0.68" />
+      <circle cx="172" cy="346" r="3.6" fill-opacity="0.34" />
+      <circle cx="232" cy="316" r="1.8" fill-opacity="0.58" />
+      <circle cx="288" cy="364" r="2.4" fill-opacity="0.48" />
+      <circle cx="96" cy="368" r="1.6" fill-opacity="0.62" />
+      <circle cx="352" cy="378" r="2.0" fill-opacity="0.44" />
+    </g>
+  </g>
+</svg>

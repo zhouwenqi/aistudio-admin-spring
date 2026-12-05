@@ -4,6 +4,7 @@ import { Button, Card, Col, Row, Segmented, Statistic, Table, message, theme } f
 import type { ColumnsType } from "antd/es/table";
 import { CheckCircleOutlined, DownloadOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
+import { generate } from "@ant-design/colors";
 import AppChart, { type AppChartOption } from "@/components/AppChart";
 import { PageHeader } from "@/components/PageHeader";
 import { exportToCsv } from "@/utils/exportCsv";
@@ -43,6 +44,7 @@ export default function ConsolePaymentsPage() {
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const { token } = theme.useToken();
+  const primaryPalette = useMemo(() => generate(token.colorPrimary), [token.colorPrimary]);
   const [period, setPeriod] = useState<string>("30d");
 
   const rows = BATCHES_BY_PERIOD[period] || BATCHES_BY_PERIOD["30d"];
@@ -91,12 +93,19 @@ export default function ConsolePaymentsPage() {
           data: rows.map((r, i) => ({
             value: r.net,
             name: isZh ? r.channelZh : r.channelEn,
-            itemStyle: { color: [token.colorPrimary, "#b66e3a", "#d4a373", "#78716c"][i % 4] },
+            itemStyle: {
+              color: [
+                primaryPalette[5] || token.colorPrimary,
+                primaryPalette[3] || "#ea8aa8",
+                primaryPalette[2] || "#f2a7be",
+                "#9c858e",
+              ][i % 4],
+            },
           })),
         },
       ],
     }),
-    [rows, isZh, token.colorPrimary]
+    [rows, isZh, token.colorPrimary, primaryPalette]
   );
 
   const columns: ColumnsType<SettlementBatch> = [

@@ -12,6 +12,7 @@ import {
 } from "@ant-design/icons";
 import { useIntl } from "react-intl";
 import { useNavigate } from "react-router";
+import { generate } from "@ant-design/colors";
 import AppChart, { type AppChartOption } from "@/components/AppChart";
 import { PageHeader } from "@/components/PageHeader";
 
@@ -20,6 +21,7 @@ export default function WelcomePage() {
   const navigate = useNavigate();
   const { token } = theme.useToken();
   const isZh = intl.locale.startsWith("zh");
+  const primaryPalette = useMemo(() => generate(token.colorPrimary), [token.colorPrimary]);
 
   const revenueOption = useMemo<AppChartOption>(
     () => ({
@@ -89,15 +91,15 @@ export default function WelcomePage() {
           center: ["50%", "44%"],
           label: { show: false },
           data: [
-            { value: 44, name: isZh ? "微信小程序" : "Mini Program", itemStyle: { color: token.colorPrimary } },
-            { value: 28, name: isZh ? "Web 商城" : "Web Store", itemStyle: { color: "#b66e3a" } },
-            { value: 18, name: isZh ? "App 客户端" : "Mobile App", itemStyle: { color: "#d4a373" } },
-            { value: 10, name: isZh ? "企业采购" : "B2B Direct", itemStyle: { color: "#78716c" } },
+            { value: 44, name: isZh ? "微信小程序" : "Mini Program", itemStyle: { color: primaryPalette[5] || token.colorPrimary } },
+            { value: 28, name: isZh ? "Web 商城" : "Web Store", itemStyle: { color: primaryPalette[3] || "#ea8aa8" } },
+            { value: 18, name: isZh ? "App 客户端" : "Mobile App", itemStyle: { color: primaryPalette[2] || "#f2a7be" } },
+            { value: 10, name: isZh ? "企业采购" : "B2B Direct", itemStyle: { color: primaryPalette[1] || "#a3b8ab" } },
           ],
         },
       ],
     }),
-    [isZh, token.colorPrimary]
+    [isZh, token.colorPrimary, primaryPalette]
   );
 
   const shortcuts = [

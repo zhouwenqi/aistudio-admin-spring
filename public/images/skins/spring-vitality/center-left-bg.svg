@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="800" viewBox="0 0 760 800" fill="none">
+  <defs>
+    <radialGradient id="sv-cl-glow" cx="34%" cy="40%" r="54%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.22" />
+      <stop offset="46%" stop-color="#a7f3d0" stop-opacity="0.16" />
+      <stop offset="78%" stop-color="#dcfce7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#f2f9f4" stop-opacity="0" />
+    </radialGradient>
+    <mask id="sv-cl-mask">
+      <radialGradient id="sv-cl-mask-grad" cx="38%" cy="44%" r="54%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="64%" stop-color="white" stop-opacity="0.68" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="760" height="800" fill="url(#sv-cl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#sv-cl-mask)">
+    <rect width="760" height="800" fill="url(#sv-cl-glow)" />
+    <!-- Trailing vernal vine behind sidebar edge -->
+    <path d="M165,40 C245,165 140,340 285,515 C355,600 440,660 520,720" stroke="#1f8a4c" stroke-opacity="0.22" stroke-width="2" fill="none" />
+    <path d="M206,188 C258,176 294,192 316,228 C274,238 234,224 206,188 Z" fill="#22c55e" fill-opacity="0.22" />
+    <path d="M198,292 C148,284 116,304 102,340 C146,348 178,330 198,292 Z" fill="#4ade80" fill-opacity="0.24" />
+    <path d="M234,424 C284,406 324,422 350,456 C304,468 264,454 234,424 Z" fill="#16a34a" fill-opacity="0.20" />
+    <path d="M316,548 C272,566 248,596 246,634 C286,626 312,594 316,548 Z" fill="#4ade80" fill-opacity="0.22" />
+
+    <!-- Subtle five-petal white spring blossoms -->
+    <g transform="translate(275, 290)" fill="#ffffff" fill-opacity="0.52">
+      <circle cx="0" cy="-7" r="4.2" />
+      <circle cx="6.6" cy="-2.2" r="4.2" />
+      <circle cx="4.1" cy="5.7" r="4.2" />
+      <circle cx="-4.1" cy="5.7" r="4.2" />
+      <circle cx="-6.6" cy="-2.2" r="4.2" />
+      <circle cx="0" cy="0" r="2.6" fill="#fef08a" fill-opacity="0.78" />
+    </g>
+    <g transform="translate(362, 518)" fill="#ffffff" fill-opacity="0.46">
+      <circle cx="0" cy="-5.5" r="3.4" />
+      <circle cx="5.2" cy="-1.7" r="3.4" />
+      <circle cx="3.2" cy="4.5" r="3.4" />
+      <circle cx="-3.2" cy="4.5" r="3.4" />
+      <circle cx="-5.2" cy="-1.7" r="3.4" />
+      <circle cx="0" cy="0" r="2.1" fill="#fef08a" fill-opacity="0.75" />
+    </g>
+  </g>
+</svg>
