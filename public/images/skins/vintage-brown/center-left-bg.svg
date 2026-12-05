@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="780" viewBox="0 0 760 780" fill="none">
+  <defs>
+    <radialGradient id="cl-glow" cx="38%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#9b582c" stop-opacity="0.22" />
+      <stop offset="46%" stop-color="#c48a5a" stop-opacity="0.12" />
+      <stop offset="78%" stop-color="#dfc19e" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#f5efe6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cl-wave" x1="120" y1="60" x2="540" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b87846" stop-opacity="0" />
+      <stop offset="35%" stop-color="#8b4513" stop-opacity="0.16" />
+      <stop offset="70%" stop-color="#a6683c" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#f5efe6" stop-opacity="0" />
+    </linearGradient>
+    <mask id="cl-fade-mask">
+      <radialGradient id="cl-mask-grad" cx="40%" cy="44%" r="54%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="65%" stop-color="white" stop-opacity="0.65" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="760" height="780" fill="url(#cl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#cl-fade-mask)">
+    <rect width="760" height="780" fill="url(#cl-glow)" />
+    <path d="M110,40 C260,180 180,410 420,620 C510,700 620,730 700,760 L490,760 C270,630 140,420 120,210 Z" fill="url(#cl-wave)" />
+    <path d="M210,110 C350,240 310,430 530,610 L420,660 C240,490 230,300 160,155 Z" fill="#c68b59" fill-opacity="0.09" />
+  </g>
+</svg>

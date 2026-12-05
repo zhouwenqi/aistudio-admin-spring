@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" fill="none">
+  <defs>
+    <radialGradient id="bl-glow-1" cx="16%" cy="86%" r="64%">
+      <stop offset="0%" stop-color="#7c3f18" stop-opacity="0.30" />
+      <stop offset="45%" stop-color="#a86434" stop-opacity="0.18" />
+      <stop offset="78%" stop-color="#cfa072" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#f5efe6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bl-ribbon-1" x1="0" y1="140" x2="720" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5c2c10" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#9e5b2f" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#d4a373" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bl-ribbon-2" x1="0" y1="220" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b4513" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#c68b59" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f5efe6" stop-opacity="0" />
+    </linearGradient>
+    <mask id="bl-fade-mask">
+      <radialGradient id="bl-mask-grad" cx="15%" cy="88%" r="74%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.72" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="880" height="400" fill="url(#bl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#bl-fade-mask)">
+    <rect width="880" height="400" fill="url(#bl-glow-1)" />
+    <path d="M0,160 C210,235 420,255 720,400 L0,400 Z" fill="url(#bl-ribbon-1)" />
+    <path d="M0,240 C190,295 360,315 590,400 L0,400 Z" fill="url(#bl-ribbon-2)" />
+    <path d="M0,95 C140,210 310,275 510,400 L290,400 C160,315 65,245 0,165 Z" fill="#b07244" fill-opacity="0.10" />
+    <g fill="#fff8ee" fill-opacity="0.50">
+      <circle cx="64" cy="312" r="1.8" />
+      <circle cx="118" cy="284" r="1.3" />
+      <circle cx="168" cy="348" r="2.2" />
+      <circle cx="228" cy="316" r="1.4" />
+      <circle cx="286" cy="364" r="1.9" />
+      <circle cx="96" cy="368" r="1.5" />
+      <circle cx="348" cy="378" r="1.2" />
+    </g>
+  </g>
+</svg>

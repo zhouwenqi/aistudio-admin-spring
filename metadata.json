@@ -1,0 +1,8 @@
+{
+  "name": "admin-spring",
+  "description": "Enterprise management console built with adminui-cli, @adminui-dev/antd-layout, official redWavesLight skin, and full zh-CN / en-US internationalization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

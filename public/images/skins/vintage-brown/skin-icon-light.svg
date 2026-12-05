@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="vb-tile-bg" x1="0" y1="0" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b4513" stop-opacity="0.82" />
+      <stop offset="48%" stop-color="#d4a373" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#f5efe6" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="vb-tile-wave" x1="40" y1="0" x2="260" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5c2c10" stop-opacity="0.52" />
+      <stop offset="65%" stop-color="#b87442" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#f5efe6" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="#f5efe6" />
+  <rect width="300" height="300" fill="url(#vb-tile-bg)" />
+  <path d="M0,0 L165,0 C115,105 95,210 155,300 L0,300 Z" fill="url(#vb-tile-wave)" />
+  <path d="M90,0 L235,0 C175,115 170,215 245,300 L140,300 C85,200 75,105 90,0 Z" fill="#fff8ee" fill-opacity="0.24" />
+  <g fill="#fffdf9" fill-opacity="0.72">
+    <circle cx="215" cy="48" r="4.2" />
+    <circle cx="178" cy="84" r="2.4" />
+    <circle cx="248" cy="112" r="5" />
+    <circle cx="144" cy="156" r="2.8" />
+    <circle cx="76" cy="118" r="2.2" />
+    <circle cx="196" cy="212" r="3.4" />
+    <circle cx="106" cy="238" r="1.9" />
+  </g>
+</svg>
