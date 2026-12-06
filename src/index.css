@@ -19,12 +19,12 @@
 }
 
 #nprogress .bar {
-  background: var(--pageload-bar-color, #c2410c) !important;
+  background: var(--pageload-bar-color, #027ac0) !important;
   height: 2px !important;
 }
 
 #nprogress .peg {
-  box-shadow: 0 0 10px var(--pageload-bar-color, #c2410c), 0 0 5px var(--pageload-bar-color, #c2410c) !important;
+  box-shadow: 0 0 10px var(--pageload-bar-color, #027ac0), 0 0 5px var(--pageload-bar-color, #027ac0) !important;
 }
 
 [class*="Layout-module_rootBackground"] img {

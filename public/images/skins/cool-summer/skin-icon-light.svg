@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="cs-tile-bg" x1="270" y1="0" x2="30" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.80" />
+      <stop offset="48%" stop-color="#7dd3fc" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.84" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="#edf8ff" />
+  <rect width="300" height="300" fill="url(#cs-tile-bg)" />
+  <ellipse cx="150" cy="212" rx="115" ry="34" stroke="#ffffff" stroke-opacity="0.54" stroke-width="2" fill="none" />
+  <ellipse cx="150" cy="212" rx="72" ry="20" stroke="#f0f9ff" stroke-opacity="0.48" stroke-width="1.5" fill="none" />
+  <!-- Geometric sailboat centerpiece -->
+  <g transform="translate(88, 66)">
+    <polygon points="62,4 62,116 8,108" fill="#ffffff" fill-opacity="0.84" />
+    <polygon points="68,26 118,112 68,116" fill="#e0f2fe" fill-opacity="0.72" />
+    <polygon points="4,124 124,124 104,140 22,140" fill="#0284c7" fill-opacity="0.52" />
+  </g>
+  <path d="M236,56 L240,66 L250,70 L240,74 L236,84 L232,74 L222,70 L232,66 Z" fill="#ffffff" fill-opacity="0.82" />
+  <circle cx="64" cy="96" r="5" fill="#f0f9ff" fill-opacity="0.70" />
+</svg>

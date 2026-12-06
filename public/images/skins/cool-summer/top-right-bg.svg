@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" fill="none">
+  <defs>
+    <radialGradient id="cs-tr-glow" cx="84%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.62" />
+      <stop offset="34%" stop-color="#7dd3fc" stop-opacity="0.30" />
+      <stop offset="68%" stop-color="#0ea5e9" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#edf8ff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cs-sail-1" x1="760" y1="20" x2="860" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.44" />
+    </linearGradient>
+    <linearGradient id="cs-sail-2" x1="810" y1="50" x2="900" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.54" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.32" />
+    </linearGradient>
+    <linearGradient id="cs-ice-shard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.30" />
+    </linearGradient>
+    <mask id="cs-tr-mask">
+      <radialGradient id="cs-tr-mask-grad" cx="83%" cy="15%" r="74%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.82" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="960" height="400" fill="url(#cs-tr-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#cs-tr-mask)">
+    <rect width="960" height="400" fill="url(#cs-tr-glow)" />
+
+    <!-- Concentric clear sky-blue pool / lagoon ripples in upper-right -->
+    <ellipse cx="835" cy="96" rx="220" ry="92" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" fill="none" />
+    <ellipse cx="835" cy="96" rx="164" ry="68" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="1.2" fill="none" />
+    <ellipse cx="835" cy="96" rx="110" ry="44" stroke="#0ea5e9" stroke-opacity="0.24" stroke-width="1.1" fill="none" />
+
+    <ellipse cx="640" cy="52" rx="135" ry="48" stroke="#ffffff" stroke-opacity="0.40" stroke-width="1.1" stroke-dasharray="10 8" fill="none" />
+
+    <!-- Minimalist geometric sailboat gliding on sky-blue water -->
+    <g transform="translate(778, 34)">
+      <polygon points="56,6 56,104 6,98" fill="url(#cs-sail-1)" />
+      <polygon points="62,24 106,102 62,104" fill="url(#cs-sail-2)" />
+      <polygon points="0,112 114,112 96,126 16,126" fill="#0284c7" fill-opacity="0.32" />
+      <line x1="12" y1="134" x2="98" y2="134" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.4" />
+      <line x1="28" y1="142" x2="82" y2="142" stroke="#38bdf8" stroke-opacity="0.40" stroke-width="1.2" />
+    </g>
+
+    <!-- Crisp ice-crystal facets -->
+    <g transform="translate(658, 128) rotate(14)">
+      <polygon points="0,-20 18,-6 11,16 -11,16 -18,-6" fill="url(#cs-ice-shard)" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1" />
+      <polyline points="-18,-6 0,0 18,-6 M0,0 0,16" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.9" fill="none" />
+    </g>
+    <g transform="translate(918, 186) rotate(-18) scale(0.82)">
+      <polygon points="0,-20 18,-6 11,16 -11,16 -18,-6" fill="url(#cs-ice-shard)" stroke="#ffffff" stroke-opacity="0.62" stroke-width="1" />
+    </g>
+
+    <!-- 4-point water sunlight glints & sparkling bubbles -->
+    <g fill="#ffffff">
+      <path d="M726,48 L729,57 L738,60 L729,63 L726,72 L723,63 L714,60 L723,57 Z" fill-opacity="0.76" />
+      <path d="M902,94 L904,100 L910,102 L904,104 L902,110 L900,104 L894,102 L900,100 Z" fill-opacity="0.64" />
+      <circle cx="708" cy="112" r="4" fill-opacity="0.45" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1" />
+      <circle cx="876" cy="216" r="3" fill-opacity="0.50" />
+      <circle cx="604" cy="86" r="2.2" fill-opacity="0.48" />
+    </g>
+  </g>
+</svg>

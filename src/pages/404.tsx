@@ -8,15 +8,15 @@ export default function NotFound() {
     <ConfigProvider
       theme={{
         token: {
-          colorPrimary: "#c2410c",
-          colorLink: "#d97706",
-          colorBgBase: "#fbf6ef",
-          colorTextBase: "#271911",
+          colorPrimary: "#027ac0",
+          colorLink: "#0284c7",
+          colorBgBase: "#edf8ff",
+          colorTextBase: "#0a2540",
         },
       }}
     >
       <Flex
-        style={{ width: "100vw", height: "100vh", background: "#fbf6ef" }}
+        style={{ width: "100vw", height: "100vh", background: "#edf8ff" }}
         align="center"
         justify="center"
       >

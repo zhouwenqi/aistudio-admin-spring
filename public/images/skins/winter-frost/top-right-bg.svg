@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" fill="none">
+  <defs>
+    <radialGradient id="wf-tr-glow" cx="84%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.62" />
+      <stop offset="34%" stop-color="#93c5fd" stop-opacity="0.26" />
+      <stop offset="68%" stop-color="#334e7b" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f3f6fb" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wf-pine-grad" x1="820" y1="0" x2="960" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.34" />
+    </linearGradient>
+    <mask id="wf-tr-mask">
+      <radialGradient id="wf-tr-mask-grad" cx="83%" cy="15%" r="74%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.82" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="960" height="400" fill="url(#wf-tr-mask-grad)" />
+    </mask>
+    <!-- Reusable 6-axis dendritic snowflake arm -->
+    <g id="wf-flake-arm">
+      <line x1="0" y1="0" x2="0" y2="-46" stroke-width="1.8" stroke-linecap="round" />
+      <polyline points="-9,-20 0,-12 9,-20" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="-13,-34 0,-24 13,-34" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+      <polyline points="-6,-41 0,-35 6,-41" fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </defs>
+  <g mask="url(#wf-tr-mask)">
+    <rect width="960" height="400" fill="url(#wf-tr-glow)" />
+
+    <!-- Frosted pine bough silhouette in upper-right corner -->
+    <path d="M680,-8 C760,34 860,48 965,36" stroke="#334e7b" stroke-opacity="0.24" stroke-width="2" fill="none" />
+    <g stroke="#334e7b" stroke-opacity="0.24" stroke-width="1.4" stroke-linecap="round">
+      <path d="M740,18 L718,46 M740,18 L732,52 M740,18 L752,48 M740,18 L762,40" />
+      <path d="M810,36 L786,74 M810,36 L802,80 M810,36 L822,78 M810,36 L836,68" />
+      <path d="M888,42 L866,86 M888,42 L884,92 M888,42 L904,88 M888,42 L922,76" />
+    </g>
+    <!-- Frost dust highlights on pine tips -->
+    <g fill="#ffffff" fill-opacity="0.72">
+      <circle cx="718" cy="46" r="1.6" />
+      <circle cx="802" cy="80" r="1.8" />
+      <circle cx="884" cy="92" r="2.0" />
+      <circle cx="922" cy="76" r="1.6" />
+    </g>
+
+    <!-- Primary large dendritic crystal snowflake -->
+    <g transform="translate(848, 128) rotate(12) scale(1.18)" stroke="#ffffff" stroke-opacity="0.78">
+      <use href="#wf-flake-arm" />
+      <use href="#wf-flake-arm" transform="rotate(60)" />
+      <use href="#wf-flake-arm" transform="rotate(120)" />
+      <use href="#wf-flake-arm" transform="rotate(180)" />
+      <use href="#wf-flake-arm" transform="rotate(240)" />
+      <use href="#wf-flake-arm" transform="rotate(300)" />
+      <polygon points="0,-10 8.6,-5 8.6,5 0,10 -8.6,5 -8.6,-5" fill="#bfdbfe" fill-opacity="0.30" stroke-width="1.2" />
+    </g>
+
+    <!-- Secondary mid dendritic crystal snowflake -->
+    <g transform="translate(706, 98) rotate(-18) scale(0.68)" stroke="#334e7b" stroke-opacity="0.30">
+      <use href="#wf-flake-arm" />
+      <use href="#wf-flake-arm" transform="rotate(60)" />
+      <use href="#wf-flake-arm" transform="rotate(120)" />
+      <use href="#wf-flake-arm" transform="rotate(180)" />
+      <use href="#wf-flake-arm" transform="rotate(240)" />
+      <use href="#wf-flake-arm" transform="rotate(300)" />
+    </g>
+
+    <!-- Crisp hexagonal ice crystal polygons -->
+    <g transform="translate(770, 198) rotate(20)" fill="#ffffff" fill-opacity="0.45" stroke="#334e7b" stroke-opacity="0.22" stroke-width="1">
+      <polygon points="0,-12 10.4,-6 10.4,6 0,12 -10.4,6 -10.4,-6" />
+    </g>
+    <g transform="translate(918, 224) rotate(-8) scale(0.75)" fill="#dbeafe" fill-opacity="0.52" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1">
+      <polygon points="0,-12 10.4,-6 10.4,6 0,12 -10.4,6 -10.4,-6" />
+    </g>
+
+    <!-- Gentle winter snowfall dots -->
+    <g fill="#ffffff">
+      <circle cx="628" cy="72" r="2.2" fill-opacity="0.65" />
+      <circle cx="662" cy="148" r="1.8" fill-opacity="0.55" />
+      <circle cx="754" cy="48" r="2.4" fill-opacity="0.68" />
+      <circle cx="928" cy="152" r="2.0" fill-opacity="0.60" />
+      <circle cx="812" cy="244" r="1.6" fill-opacity="0.50" />
+    </g>
+  </g>
+</svg>

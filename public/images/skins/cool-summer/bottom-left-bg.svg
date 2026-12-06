@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" fill="none">
+  <defs>
+    <radialGradient id="cs-bl-glow" cx="15%" cy="86%" r="66%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.26" />
+      <stop offset="44%" stop-color="#7dd3fc" stop-opacity="0.24" />
+      <stop offset="78%" stop-color="#bae6fd" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#edf8ff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cs-coral-grad" x1="30" y1="420" x2="180" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.40" />
+    </linearGradient>
+    <mask id="cs-bl-mask">
+      <radialGradient id="cs-bl-mask-grad" cx="14%" cy="88%" r="76%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.78" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="900" height="420" fill="url(#cs-bl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#cs-bl-mask)">
+    <rect width="900" height="420" fill="url(#cs-bl-glow)" />
+
+    <!-- Concentric sky-lagoon ripple rings along bottom-left -->
+    <ellipse cx="145" cy="395" rx="260" ry="86" stroke="#ffffff" stroke-opacity="0.56" stroke-width="1.5" fill="none" />
+    <ellipse cx="145" cy="395" rx="190" ry="62" stroke="#0ea5e9" stroke-opacity="0.24" stroke-width="1.2" fill="none" />
+    <ellipse cx="145" cy="395" rx="120" ry="38" stroke="#38bdf8" stroke-opacity="0.30" stroke-width="1.1" fill="none" />
+
+    <!-- Delicate sky-blue branching sea coral fan -->
+    <g stroke="url(#cs-coral-grad)" stroke-linecap="round" fill="none">
+      <path d="M56,420 C60,360 72,306 102,248" stroke-width="5" />
+      <path d="M68,358 C42,332 30,304 26,274" stroke-width="3.6" />
+      <path d="M78,314 C104,284 128,270 150,256" stroke-width="3.4" />
+      <path d="M90,280 C76,256 76,232 82,212" stroke-width="2.8" />
+      <path d="M114,292 C130,308 148,308 164,296" stroke-width="2.6" />
+    </g>
+
+    <!-- Geometric scallop seashell -->
+    <g transform="translate(184, 378) rotate(-14)">
+      <path d="M-28,0 C-30,-22 -14,-36 0,-36 C14,-36 30,-22 28,0 L12,10 L-12,10 Z" fill="#ffffff" fill-opacity="0.60" stroke="#0284c7" stroke-opacity="0.24" stroke-width="1.2" />
+      <path d="M0,10 L0,-34 M0,10 L-14,-30 M0,10 L14,-30 M0,10 L-24,-16 M0,10 L24,-16" stroke="#0ea5e9" stroke-opacity="0.26" stroke-width="1" />
+    </g>
+
+    <!-- Stylized 5-arm summer starfish -->
+    <g transform="translate(278, 366) rotate(18)">
+      <path d="M0,-24 L6,-8 L23,-7 L10,4 L15,21 L0,11 L-15,21 L-10,4 L-23,-7 L-6,-8 Z" fill="#38bdf8" fill-opacity="0.34" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.1" />
+      <circle cx="0" cy="0" r="2.2" fill="#ffffff" fill-opacity="0.80" />
+    </g>
+
+    <!-- Effervescent rising sky-mist bubbles -->
+    <g stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.2" fill="#bae6fd" fill-opacity="0.28">
+      <circle cx="132" cy="242" r="8" />
+      <circle cx="164" cy="214" r="5" />
+      <circle cx="224" cy="306" r="6.5" />
+      <circle cx="344" cy="348" r="4.5" />
+    </g>
+    <circle cx="130" cy="240" r="2" fill="#ffffff" fill-opacity="0.85" />
+  </g>
+</svg>
