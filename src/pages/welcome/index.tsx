@@ -71,7 +71,11 @@ export default function WelcomePage() {
           type: "line",
           smooth: true,
           yAxisIndex: 1,
-          itemStyle: { color: "#d97706" },
+          itemStyle: {
+            color: ["#c2410c", "#c64113", "#8b4513"].includes(token.colorPrimary.toLowerCase())
+              ? "#0f766e"
+              : "#d97706",
+          },
           lineStyle: { width: 2.5 },
           data: [920, 1040, 1130, 995, 1260, 1390, 1340, 1480, 1590, 1510, 1680, 1810, 1740, 1924],
         },

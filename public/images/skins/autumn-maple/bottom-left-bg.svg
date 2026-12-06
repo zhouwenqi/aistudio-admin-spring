@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" fill="none">
+  <defs>
+    <radialGradient id="am-bl-glow" cx="14%" cy="86%" r="66%">
+      <stop offset="0%" stop-color="#c2410c" stop-opacity="0.26" />
+      <stop offset="44%" stop-color="#f59e0b" stop-opacity="0.20" />
+      <stop offset="78%" stop-color="#fed7aa" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#fbf6ef" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="am-wheat-grad" x1="20" y1="420" x2="210" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b45309" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.36" />
+    </linearGradient>
+    <mask id="am-bl-mask">
+      <radialGradient id="am-bl-mask-grad" cx="14%" cy="88%" r="76%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.78" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="900" height="420" fill="url(#am-bl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#am-bl-mask)">
+    <rect width="900" height="420" fill="url(#am-bl-glow)" />
+
+    <!-- Subtle golden autumn wind sweep along lower edge -->
+    <path d="M0,368 C170,336 330,382 540,398 C640,406 720,414 800,420" stroke="#c2410c" stroke-opacity="0.16" stroke-width="1.8" fill="none" />
+    <path d="M0,392 C145,368 295,402 470,416" stroke="#d97706" stroke-opacity="0.20" stroke-width="1.4" fill="none" />
+
+    <!-- Golden autumn wheat stalks swaying gently -->
+    <g stroke="#b45309" stroke-opacity="0.32" stroke-width="1.8" fill="none">
+      <path d="M54,420 C62,340 86,272 128,210" />
+      <path d="M126,420 C138,354 166,298 206,248" />
+      <path d="M210,420 C226,374 252,334 286,302" />
+    </g>
+    <!-- Wheat grain kernels along stalk 1 -->
+    <g fill="url(#am-wheat-grad)">
+      <ellipse cx="104" cy="242" rx="9" ry="4" transform="rotate(-48 104 242)" />
+      <ellipse cx="114" cy="252" rx="9" ry="4" transform="rotate(-12 114 252)" />
+      <ellipse cx="114" cy="226" rx="9" ry="4" transform="rotate(-48 114 226)" />
+      <ellipse cx="124" cy="236" rx="9" ry="4" transform="rotate(-12 124 236)" />
+      <ellipse cx="124" cy="212" rx="8" ry="3.5" transform="rotate(-44 124 212)" />
+      <ellipse cx="132" cy="220" rx="8" ry="3.5" transform="rotate(-8 132 220)" />
+
+      <!-- Wheat grain kernels along stalk 2 -->
+      <ellipse cx="182" cy="276" rx="8.5" ry="3.8" transform="rotate(-42 182 276)" />
+      <ellipse cx="192" cy="285" rx="8.5" ry="3.8" transform="rotate(-6 192 285)" />
+      <ellipse cx="192" cy="260" rx="8.5" ry="3.8" transform="rotate(-42 192 260)" />
+      <ellipse cx="202" cy="269" rx="8.5" ry="3.8" transform="rotate(-6 202 269)" />
+      <ellipse cx="204" cy="246" rx="7.5" ry="3.2" transform="rotate(-38 204 246)" />
+    </g>
+
+    <!-- Sculpted autumn acorns -->
+    <g transform="translate(274, 368) rotate(-24)">
+      <path d="M-12,0 C-12,16 -5,26 0,28 C5,26 12,16 12,0 Z" fill="#9a3412" fill-opacity="0.30" />
+      <path d="M-14,1 C-14,-9 -7,-13 0,-13 C7,-13 14,-9 14,1 Z" fill="#7c2d12" fill-opacity="0.38" />
+      <path d="M0,-13 L0,-20" stroke="#7c2d12" stroke-opacity="0.40" stroke-width="2" />
+    </g>
+    <g transform="translate(314, 384) rotate(32) scale(0.78)">
+      <path d="M-12,0 C-12,16 -5,26 0,28 C5,26 12,16 12,0 Z" fill="#b45309" fill-opacity="0.28" />
+      <path d="M-14,1 C-14,-9 -7,-13 0,-13 C7,-13 14,-9 14,1 Z" fill="#7c2d12" fill-opacity="0.34" />
+      <path d="M0,-13 L0,-19" stroke="#7c2d12" stroke-opacity="0.36" stroke-width="2" />
+    </g>
+
+    <!-- Fallen maple & ginkgo leaves -->
+    <g transform="translate(92, 350) rotate(18) scale(0.76)">
+      <path d="M0,-58 L10,-32 L32,-42 L22,-16 L50,-14 L30,6 L42,22 L14,16 L7,42 L0,24 L-7,42 L-14,16 L-42,22 L-30,6 L-50,-14 L-22,-16 L-32,-42 L-10,-32 Z" fill="#c2410c" fill-opacity="0.26" />
+      <path d="M0,24 L0,-44 M0,6 L-30,-10 M0,6 L30,-10" stroke="#fff7ed" stroke-opacity="0.34" stroke-width="1.1" />
+    </g>
+    <g transform="translate(184, 378) rotate(-42) scale(0.88)">
+      <path d="M0,36 L0,14 C-26,10 -44,-10 -38,-32 C-24,-36 -10,-30 -3,-15 L0,-26 L3,-15 C10,-30 24,-36 38,-32 C44,-10 26,10 0,14 Z" fill="#f59e0b" fill-opacity="0.30" />
+    </g>
+
+    <!-- Subtle warm golden speckles -->
+    <g fill="#f59e0b">
+      <circle cx="156" cy="312" r="2.4" fill-opacity="0.45" />
+      <circle cx="348" cy="356" r="2.8" fill-opacity="0.36" />
+      <circle cx="242" cy="284" r="1.8" fill-opacity="0.42" />
+    </g>
+  </g>
+</svg>

@@ -98,7 +98,7 @@ export default function ConsolePaymentsPage() {
                 primaryPalette[5] || token.colorPrimary,
                 primaryPalette[3] || "#ea8aa8",
                 primaryPalette[2] || "#f2a7be",
-                "#9c858e",
+                primaryPalette[1] || "#e5c1a1",
               ][i % 4],
             },
           })),

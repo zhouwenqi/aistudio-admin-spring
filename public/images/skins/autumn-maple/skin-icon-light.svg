@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="am-tile-bg" x1="270" y1="0" x2="30" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.62" />
+      <stop offset="46%" stop-color="#fb923c" stop-opacity="0.56" />
+      <stop offset="100%" stop-color="#9a3412" stop-opacity="0.84" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="#fbf6ef" />
+  <rect width="300" height="300" fill="url(#am-tile-bg)" />
+  <path d="M0,210 C80,192 175,235 300,196" stroke="#fff7ed" stroke-opacity="0.38" stroke-width="2.5" fill="none" />
+  <!-- Palmate maple leaf centerpiece -->
+  <g transform="translate(152, 146) rotate(-14) scale(1.28)">
+    <path d="M0,-62 L11,-34 L34,-45 L24,-18 L54,-16 L32,6 L45,24 L15,18 L8,46 L0,26 L-8,46 L-15,18 L-45,24 L-32,6 L-54,-16 L-24,-18 L-34,-45 L-11,-34 Z" fill="#fff7ed" fill-opacity="0.72" />
+    <path d="M0,26 L0,56 M0,10 L0,-48 M0,6 L-34,-12 M0,6 L34,-12" stroke="#9a3412" stroke-opacity="0.35" stroke-width="1.4" />
+  </g>
+  <!-- Ginkgo accent -->
+  <g transform="translate(232, 74) rotate(24) scale(0.75)">
+    <path d="M0,36 L0,14 C-26,10 -44,-10 -38,-32 C-24,-36 -10,-30 -3,-15 L0,-26 L3,-15 C10,-30 24,-36 38,-32 C44,-10 26,10 0,14 Z" fill="#fef3c7" fill-opacity="0.76" />
+  </g>
+  <circle cx="64" cy="76" r="5" fill="#fffbeb" fill-opacity="0.62" />
+  <circle cx="228" cy="230" r="3.5" fill="#fffbeb" fill-opacity="0.56" />
+</svg>

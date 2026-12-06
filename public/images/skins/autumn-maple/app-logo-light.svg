@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 46 46" fill="none">
+  <defs>
+    <linearGradient id="am-logo-grad" x1="4" y1="2" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="52%" stop-color="#c2410c" />
+      <stop offset="100%" stop-color="#7c2d12" />
+    </linearGradient>
+    <radialGradient id="am-logo-sheen" cx="24%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <path d="M22.875 1H1V22.875C1 34.9563 10.7937 44.75 22.875 44.75C34.9562 44.75 44.75 34.9563 44.75 22.875C44.75 10.7937 34.9563 1 22.875 1Z" fill="url(#am-logo-grad)" />
+  <path d="M22.875 1H1V22.875C1 34.9563 10.7937 44.75 22.875 44.75C34.9562 44.75 44.75 34.9563 44.75 22.875C44.75 10.7937 34.9563 1 22.875 1Z" fill="url(#am-logo-sheen)" />
+  <!-- Subtle maple-vein accent & warm golden flecks -->
+  <path d="M4.2 5.2 C14 7.5 22 12 28 20 M16 8.5 L20 3.8 M21 12.2 L26.5 9.8" stroke="#fef3c7" stroke-opacity="0.26" stroke-width="0.7" fill="none" />
+  <g fill="#fffbeb" fill-opacity="0.70">
+    <circle cx="8.2" cy="6.8" r="0.6" />
+    <circle cx="34.6" cy="9.4" r="0.75" />
+    <circle cx="38.4" cy="19.0" r="0.55" />
+    <circle cx="10.4" cy="36.8" r="0.65" />
+    <circle cx="30.2" cy="38.8" r="0.55" />
+  </g>
+  <path d="M36.0917 31.5709C36.0917 33.3559 34.6447 34.8029 32.8597 34.8029C31.7701 34.8029 30.8073 34.2631 30.2219 33.4371L23.7184 26.9336L16.9007 33.7511C16.3098 34.3974 15.4599 34.8028 14.5152 34.8028C12.7303 34.8028 11.2833 33.3558 11.2833 31.5709V12.1791C11.2833 10.3942 12.7303 8.94713 14.5152 8.94713C16.3002 8.94713 17.7473 10.3942 17.7473 12.1791V23.7634L21.4319 20.0786L21.433 20.0776C21.6698 19.8409 21.9339 19.6486 22.2154 19.5007C23.4351 18.8597 24.9783 19.052 26.0038 20.0775L26.0069 20.0807L29.6278 23.7017V18.6431C29.6278 16.8581 31.0748 15.4111 32.8598 15.4111C34.6448 15.4111 36.0918 16.8581 36.0918 18.6431L36.0917 31.5709Z" fill="#FFFFFF" />
+</svg>

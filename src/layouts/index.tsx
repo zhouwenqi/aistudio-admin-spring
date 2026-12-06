@@ -9,18 +9,18 @@ import { localeMessages } from "./localeMessages";
 
 // Ensure existing browser storage updates cleanly when skin/layout defaults change
 const SKIN_MIGRATION_KEY = "admin-spring-active-skin-version";
-if (typeof window !== "undefined" && window.localStorage.getItem(SKIN_MIGRATION_KEY) !== "springVitality-v1") {
+if (typeof window !== "undefined" && window.localStorage.getItem(SKIN_MIGRATION_KEY) !== "autumnMaple-v1") {
   Object.keys(window.localStorage).forEach((key) => {
     if (key.startsWith("/") || key === "adminui-default-config") {
       window.localStorage.removeItem(key);
     }
   });
-  window.localStorage.setItem(SKIN_MIGRATION_KEY, "springVitality-v1");
+  window.localStorage.setItem(SKIN_MIGRATION_KEY, "autumnMaple-v1");
 }
 
 /**
  * Main layout shell for admin-spring using @adminui-dev/antd-layout
- * with springVitality, pinkRomance, vintageBrown, and redWavesLight skins registered.
+ * with autumnMaple, springVitality, pinkRomance, vintageBrown, and redWavesLight skins registered.
  */
 export default function DashboardLayout() {
   return (

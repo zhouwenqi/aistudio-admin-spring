@@ -30,7 +30,7 @@ function LoginForm() {
         justifyContent: "center",
         padding: "24px",
         background:
-          "radial-gradient(circle at 85% 15%, rgba(31, 138, 76, 0.16), transparent 45%), radial-gradient(circle at 12% 85%, rgba(134, 239, 172, 0.22), transparent 42%), #f2f9f4",
+          "radial-gradient(circle at 85% 15%, rgba(194, 65, 12, 0.16), transparent 45%), radial-gradient(circle at 12% 85%, rgba(245, 158, 11, 0.20), transparent 42%), #fbf6ef",
       }}
     >
       <Card
@@ -38,16 +38,16 @@ function LoginForm() {
           width: "100%",
           maxWidth: "400px",
           borderRadius: "12px",
-          borderColor: "rgba(31, 138, 76, 0.18)",
+          borderColor: "rgba(194, 65, 12, 0.20)",
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "24px" }}>
-          <WardenLogo size={40} color="#1f8a4c" />
+          <WardenLogo size={40} color="#c2410c" />
           <div>
-            <h1 style={{ margin: 0, fontSize: "20px", fontWeight: 700, color: "#132419" }}>
+            <h1 style={{ margin: 0, fontSize: "20px", fontWeight: 700, color: "#271911" }}>
               {intl.formatMessage({ id: "login.title" })}
             </h1>
-            <p style={{ margin: "2px 0 0", fontSize: "13px", color: "#496553" }}>
+            <p style={{ margin: "2px 0 0", fontSize: "13px", color: "#664c3b" }}>
               {intl.formatMessage({ id: "login.subtitle" })}
             </p>
           </div>
@@ -100,10 +100,10 @@ export default function LoginPage() {
     <ConfigProvider
       theme={{
         token: {
-          colorPrimary: "#1f8a4c",
-          colorLink: "#28a35b",
-          colorBgBase: "#f2f9f4",
-          colorTextBase: "#132419",
+          colorPrimary: "#c2410c",
+          colorLink: "#d97706",
+          colorBgBase: "#fbf6ef",
+          colorTextBase: "#271911",
         },
       }}
     >
