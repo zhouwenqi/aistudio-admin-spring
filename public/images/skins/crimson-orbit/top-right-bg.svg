@@ -1,0 +1,148 @@
+<svg width="960" height="400" viewBox="0 0 960 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Soft bottom and left edge fade masks so zero shapes cut with hard straight borders -->
+    <linearGradient id="bottomSoftFade" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="92%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="leftSoftFade" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="18%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+    <mask id="topRightMask">
+      <rect width="960" height="400" fill="url(#bottomSoftFade)" />
+    </mask>
+    <mask id="leftMask">
+      <rect width="960" height="400" fill="url(#leftSoftFade)" />
+    </mask>
+
+    <!-- Subtle abyssal deep-space navy wash -->
+    <radialGradient id="deepSpaceGlow" cx="76%" cy="28%" r="60%">
+      <stop offset="0%" stop-color="#0e223d" stop-opacity="0.46" />
+      <stop offset="50%" stop-color="#071324" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#03060b" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Distant companion moon shading -->
+    <radialGradient id="companionAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#7f1d1d" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#020305" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="companionGrad" cx="32%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#ffc3a6" />
+      <stop offset="38%" stop-color="#e34d42" />
+      <stop offset="78%" stop-color="#871616" />
+      <stop offset="100%" stop-color="#2e0608" />
+    </radialGradient>
+    <radialGradient id="companionShadowMask" cx="28%" cy="26%" r="68%">
+      <stop offset="46%" stop-color="#1e0305" stop-opacity="0" />
+      <stop offset="80%" stop-color="#1e0305" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#0a0102" stop-opacity="0.86" />
+    </radialGradient>
+    <radialGradient id="mareSoftA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b0508" stop-opacity="0.68" />
+      <stop offset="52%" stop-color="#6b0f12" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#6b0f12" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Glowing vertical meteor / plasma streak gradient -->
+    <linearGradient id="meteorStreak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fecaca" stop-opacity="0.92" />
+      <stop offset="28%" stop-color="#ef4444" stop-opacity="0.82" />
+      <stop offset="75%" stop-color="#b91c1c" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="companionSurfaceNoise" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="23" result="noise" />
+      <feColorMatrix
+        type="matrix"
+        values="
+          0 0 0 0 0.26
+          0 0 0 0 0.03
+          0 0 0 0 0.04
+          0 0 0 0.54 0"
+        in="noise"
+        result="rustNoise"
+      />
+      <feGaussianBlur stdDeviation="0.65" in="rustNoise" />
+    </filter>
+    <filter id="planetFineTexture" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="1.6" />
+    </filter>
+    <clipPath id="companionClip">
+      <circle cx="776" cy="138" r="18" />
+    </clipPath>
+  </defs>
+
+  <g mask="url(#topRightMask)">
+    <!-- Deep void corner ambience -->
+    <rect width="960" height="400" fill="url(#deepSpaceGlow)" />
+
+    <!-- Fine starry deep space & faint diagonal Milky Way dust scatter -->
+    <g mask="url(#leftMask)" fill="#e2e8f0">
+      <circle cx="215" cy="48" r="0.9" opacity="0.45" />
+      <circle cx="268" cy="84" r="1.1" opacity="0.58" />
+      <circle cx="322" cy="34" r="1.3" opacity="0.7" />
+      <circle cx="378" cy="68" r="0.8" opacity="0.42" />
+      <circle cx="424" cy="108" r="1.1" opacity="0.52" />
+      <circle cx="468" cy="44" r="1.2" opacity="0.64" />
+      <circle cx="516" cy="76" r="0.9" opacity="0.48" />
+      <circle cx="564" cy="28" r="1.4" opacity="0.76" />
+      <circle cx="628" cy="58" r="1.0" opacity="0.56" />
+      <circle cx="694" cy="96" r="1.2" opacity="0.62" />
+      <circle cx="818" cy="32" r="1.3" opacity="0.74" />
+      <circle cx="864" cy="74" r="1.5" opacity="0.84" />
+      <circle cx="912" cy="46" r="1.1" opacity="0.66" />
+      <circle cx="936" cy="112" r="0.9" opacity="0.5" />
+      <circle cx="888" cy="146" r="1.2" opacity="0.62" />
+      <circle cx="848" cy="198" r="0.9" opacity="0.46" />
+      <circle cx="924" cy="212" r="1.1" opacity="0.5" />
+      <circle cx="718" cy="186" r="0.8" opacity="0.44" />
+      <circle cx="644" cy="148" r="0.9" opacity="0.46" />
+      <circle cx="792" cy="242" r="0.6" opacity="0.34" />
+      <circle cx="814" cy="222" r="0.7" opacity="0.38" />
+      <circle cx="836" cy="184" r="0.6" opacity="0.32" />
+      <circle cx="858" cy="156" r="0.7" opacity="0.4" />
+      <circle cx="876" cy="118" r="0.6" opacity="0.35" />
+      <circle cx="894" cy="92" r="0.8" opacity="0.42" />
+      <circle cx="908" cy="168" r="0.6" opacity="0.32" />
+      <circle cx="868" cy="236" r="0.7" opacity="0.36" />
+      <path d="M864 68 L865.5 72.5 L870 74 L865.5 75.5 L864 80 L862.5 75.5 L858 74 L862.5 72.5 Z" fill="#f8fafc" opacity="0.86" />
+      <path d="M564 22 L565.1 25.9 L569 27 L565.1 28.1 L564 32 L562.9 28.1 L559 27 L562.9 25.9 Z" fill="#dbeafe" opacity="0.72" />
+    </g>
+
+    <!-- Subtle distant orbital satellite silhouette -->
+    <g transform="translate(822, 68) rotate(-24)" opacity="0.58" stroke="#94a3b8" stroke-width="1">
+      <line x1="0" y1="-9" x2="0" y2="9" />
+      <rect x="-1.5" y="-2.5" width="3" height="5" fill="#cbd5e1" stroke="none" />
+      <line x1="-6" y1="0" x2="6" y2="0" stroke-width="0.8" />
+    </g>
+
+    <!-- Distant small red companion moon high in the upper-right deep sky -->
+    <circle cx="776" cy="138" r="46" fill="url(#companionAura)" />
+    <circle cx="776" cy="138" r="18" fill="url(#companionGrad)" />
+    <g clip-path="url(#companionClip)">
+      <rect x="754" y="116" width="44" height="44" filter="url(#companionSurfaceNoise)" opacity="0.72" />
+      <g filter="url(#planetFineTexture)">
+        <ellipse cx="783" cy="134" rx="8" ry="6" fill="url(#mareSoftA)" opacity="0.64" />
+        <ellipse cx="769" cy="145" rx="5" ry="3.5" fill="#45070a" opacity="0.38" />
+        <circle cx="770" cy="130" r="3" fill="#ffd2b8" opacity="0.22" />
+      </g>
+      <circle cx="776" cy="138" r="18" fill="url(#companionShadowMask)" opacity="0.78" />
+    </g>
+
+    <!-- Vertical Crimson Meteor / Plasma Light Streaks -->
+    <g>
+      <rect x="462" y="34" width="2.2" height="54" rx="1.1" fill="url(#meteorStreak)" opacity="0.76" />
+      <rect x="648" y="64" width="2.2" height="62" rx="1.1" fill="url(#meteorStreak)" opacity="0.72" />
+      <rect x="854" y="38" width="2.8" height="72" rx="1.4" fill="url(#meteorStreak)" opacity="0.88" />
+      <rect x="916" y="138" width="2.4" height="68" rx="1.2" fill="url(#meteorStreak)" opacity="0.74" />
+    </g>
+  </g>
+</svg>

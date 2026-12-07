@@ -1,0 +1,186 @@
+<svg width="1040" height="480" viewBox="0 0 1040 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Soft top, left, and bottom horizon fade masks so both corona and planet melt smoothly into the dark horizon -->
+    <linearGradient id="topAndBottomMaskGrad" x1="0" y1="0" x2="0" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="24%" stop-color="#ffffff" stop-opacity="0.82" />
+      <stop offset="56%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="82%" stop-color="#ffffff" stop-opacity="0.58" />
+      <stop offset="96%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="leftFadeMaskGrad" x1="0" y1="0" x2="1040" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="14%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+    <!-- Dedicated planet bottom-horizon fade so the dark sphere itself dissolves naturally into the bottom void -->
+    <linearGradient id="planetHorizonFadeGrad" x1="0" y1="355" x2="0" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0.88" />
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="93%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <mask id="topFadeMask">
+      <rect width="1040" height="480" fill="url(#topAndBottomMaskGrad)" />
+    </mask>
+    <mask id="leftFadeMask">
+      <rect width="1040" height="480" fill="url(#leftFadeMaskGrad)" />
+    </mask>
+    <mask id="planetHorizonMask">
+      <rect width="1040" height="480" fill="url(#planetHorizonFadeGrad)" />
+    </mask>
+
+    <!-- Subtle moody crimson atmospheric horizon corona shifted further right -->
+    <radialGradient id="risingCorona" cx="85%" cy="108%" r="48%">
+      <stop offset="0%" stop-color="#b91c1c" stop-opacity="0.28" />
+      <stop offset="48%" stop-color="#7f1d1d" stop-opacity="0.12" />
+      <stop offset="78%" stop-color="#450a0d" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#020305" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Dark crimson-obsidian planet illumination matching the moody lighting of the left mountain -->
+    <radialGradient id="colossalMarsGrad" cx="44%" cy="10%" r="54%">
+      <stop offset="0%" stop-color="#b92828" />
+      <stop offset="16%" stop-color="#801518" />
+      <stop offset="42%" stop-color="#440a0e" />
+      <stop offset="72%" stop-color="#190507" />
+      <stop offset="100%" stop-color="#050306" />
+    </radialGradient>
+
+    <!-- Vertical horizon lighting falloff inside sphere (starts slightly lower so top geological textures stay readable) -->
+    <linearGradient id="planetHorizonShade" x1="0" y1="376" x2="0" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#160305" stop-opacity="0" />
+      <stop offset="44%" stop-color="#0d0305" stop-opacity="0.46" />
+      <stop offset="80%" stop-color="#050306" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#020305" stop-opacity="0.98" />
+    </linearGradient>
+
+    <!-- Soft faint rim glow along upper-left curve -->
+    <radialGradient id="sunlitLimbGlow" cx="48%" cy="28%" r="46%">
+      <stop offset="0%" stop-color="#f87171" stop-opacity="0.24" />
+      <stop offset="56%" stop-color="#991b1b" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#450a0d" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Dark organic volcanic maria patches & dusty highland veins -->
+    <radialGradient id="risingMareDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0d0102" stop-opacity="0.92" />
+      <stop offset="56%" stop-color="#240507" stop-opacity="0.54" />
+      <stop offset="100%" stop-color="#240507" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="risingMareDust" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.4" />
+      <stop offset="60%" stop-color="#991b1b" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="meteorDown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fecaca" stop-opacity="0.82" />
+      <stop offset="36%" stop-color="#ef4444" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Organic procedural Mars geology texture -->
+    <filter id="colossalMarsNoise" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="4" seed="42" result="noise" />
+      <feColorMatrix
+        type="matrix"
+        values="
+          0 0 0 0 0.1
+          0 0 0 0 0.01
+          0 0 0 0 0.015
+          0 0 0 0.85 0"
+        in="noise"
+        result="rustNoise"
+      />
+      <feGaussianBlur stdDeviation="1.4" in="rustNoise" />
+    </filter>
+    <filter id="colossalBandBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3.2" />
+    </filter>
+    <filter id="colossalSoftCloud" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+
+    <clipPath id="colossalMarsClip">
+      <circle cx="885" cy="1098" r="740" />
+    </clipPath>
+  </defs>
+
+  <g mask="url(#topFadeMask)">
+    <g mask="url(#leftFadeMask)">
+      <!-- Subtle upper-right stars & vertical crimson meteor streaks above the rising planet -->
+      <g fill="#e2e8f0" opacity="0.52">
+        <circle cx="292" cy="118" r="1.0" />
+        <circle cx="384" cy="76" r="1.2" />
+        <circle cx="486" cy="142" r="0.9" />
+        <circle cx="572" cy="64" r="1.1" />
+        <circle cx="812" cy="88" r="1.2" />
+        <circle cx="934" cy="136" r="1.0" />
+      </g>
+      <rect x="408" y="96" width="2.2" height="66" rx="1.1" fill="url(#meteorDown)" opacity="0.72" />
+      <rect x="936" y="72" width="2.6" height="80" rx="1.3" fill="url(#meteorDown)" opacity="0.78" />
+
+      <!-- Soft moody crimson atmospheric horizon corona -->
+      <rect width="1040" height="480" fill="url(#risingCorona)" />
+
+      <!-- Dark Colossal Rising Planet shifted right & textured like upper-left sphere, fading smoothly into horizon -->
+      <g mask="url(#planetHorizonMask)">
+        <circle cx="885" cy="1098" r="740" fill="url(#colossalMarsGrad)" />
+        <g clip-path="url(#colossalMarsClip)">
+          <!-- Organic fractal planetary surface mottling -->
+          <rect x="440" y="348" width="600" height="140" filter="url(#colossalMarsNoise)" opacity="0.95" />
+
+          <!-- Feathered dark volcanic maria & dusty crimson-terracotta highland clouds -->
+          <g filter="url(#colossalSoftCloud)">
+            <ellipse cx="978" cy="402" rx="135" ry="48" transform="rotate(-14 978 402)" fill="url(#risingMareDark)" />
+            <ellipse cx="682" cy="422" rx="108" ry="38" transform="rotate(14 682 422)" fill="url(#risingMareDark)" opacity="0.88" />
+            <ellipse cx="835" cy="398" rx="96" ry="28" transform="rotate(-8 835 398)" fill="url(#risingMareDark)" opacity="0.72" />
+            <ellipse cx="772" cy="374" rx="105" ry="22" transform="rotate(-10 772 374)" fill="url(#risingMareDust)" />
+            <ellipse cx="912" cy="370" rx="76" ry="18" transform="rotate(6 912 370)" fill="url(#risingMareDust)" opacity="0.86" />
+          </g>
+
+          <!-- Clearly readable, softly feathered geological canyon bands & rift swirls across the rising dome -->
+          <g filter="url(#colossalBandBlur)">
+            <path
+              d="M590 426 Q715 382 848 392 Q955 400 1040 384"
+              stroke="#0f0103"
+              stroke-width="10"
+              stroke-opacity="0.65"
+              fill="none"
+            />
+            <path
+              d="M668 386 Q785 358 906 369 Q988 377 1040 368"
+              stroke="#f87171"
+              stroke-width="4.5"
+              stroke-opacity="0.34"
+              fill="none"
+            />
+            <path
+              d="M730 414 Q832 396 942 408"
+              stroke="#1a0205"
+              stroke-width="7.5"
+              stroke-opacity="0.68"
+              fill="none"
+            />
+            <path
+              d="M780 374 Q845 364 918 372"
+              stroke="#240407"
+              stroke-width="5"
+              stroke-opacity="0.52"
+              fill="none"
+            />
+          </g>
+
+          <!-- Faint atmospheric rim & smooth vertical darkening down to horizon void -->
+          <ellipse cx="772" cy="374" rx="160" ry="30" transform="rotate(-10 772 374)" fill="url(#sunlitLimbGlow)" />
+          <rect x="440" y="372" width="600" height="115" fill="url(#planetHorizonShade)" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

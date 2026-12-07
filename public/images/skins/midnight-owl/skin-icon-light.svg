@@ -1,0 +1,74 @@
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tileSky" x1="0" y1="0" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040811" />
+      <stop offset="52%" stop-color="#0d2337" />
+      <stop offset="100%" stop-color="#14324c" />
+    </linearGradient>
+    <radialGradient id="tileMoonGlow" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#ffaa3b" stop-opacity="0.58" />
+      <stop offset="55%" stop-color="#ea580c" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="tileMoon" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#ffd579" />
+      <stop offset="52%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </radialGradient>
+    <radialGradient id="tileEmber" cx="92%" cy="94%" r="44%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.72" />
+      <stop offset="52%" stop-color="#c2410c" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#040811" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="tileClip">
+      <rect width="300" height="300" rx="28" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tileClip)">
+    <rect width="300" height="300" fill="url(#tileSky)" />
+    <rect width="300" height="300" fill="url(#tileEmber)" />
+
+    <!-- Stars & crescent -->
+    <g fill="#f1f5f9">
+      <circle cx="42" cy="36" r="1.4" opacity="0.85" />
+      <circle cx="84" cy="54" r="1.0" opacity="0.6" />
+      <circle cx="122" cy="28" r="1.2" opacity="0.75" />
+      <circle cx="188" cy="40" r="1.5" opacity="0.9" />
+      <circle cx="246" cy="52" r="1.1" opacity="0.7" />
+      <circle cx="272" cy="30" r="1.3" opacity="0.8" />
+      <circle cx="62" cy="88" r="0.9" opacity="0.5" />
+      <circle cx="222" cy="88" r="1.0" opacity="0.65" />
+    </g>
+    <path d="M40 120 A6 6 0 1 1 34 128 A4.8 4.8 0 1 0 40 120 Z" fill="#fef3c7" opacity="0.85" />
+
+    <!-- Moon halo & disc -->
+    <circle cx="152" cy="136" r="96" fill="url(#tileMoonGlow)" />
+    <circle cx="152" cy="136" r="44" fill="url(#tileMoon)" />
+    <circle cx="138" cy="126" r="9" fill="#c84d0e" opacity="0.24" />
+    <circle cx="166" cy="144" r="11" fill="#c84d0e" opacity="0.22" />
+
+    <!-- Night clouds -->
+    <path d="M180 170 Q218 148 252 162 Q278 148 300 158 L300 220 L165 212 Z" fill="#132e46" opacity="0.72" />
+
+    <!-- Bare tree silhouettes -->
+    <g stroke="#03070e" stroke-linecap="round" fill="none">
+      <path d="M72 300 Q70 218 72 130" stroke-width="5.5" />
+      <path d="M71 190 Q44 162 22 138" stroke-width="2.6" />
+      <path d="M72 164 Q102 138 122 114" stroke-width="2.2" />
+      <path d="M158 300 Q164 242 182 192 Q192 174 166 172 Q132 170 104 162" stroke-width="3.6" />
+      <path d="M182 192 Q218 172 246 146" stroke-width="2.2" />
+    </g>
+
+    <!-- Horned owl on moon branch -->
+    <g transform="translate(154, 148)">
+      <path d="M-4 20 L-6 31 L0 28 L4 31 L5 20 Z" fill="#03070e" />
+      <path d="M-9 5 C-10 -3 -7 -9 -5 -12 L-8 -18 L-2 -14 C0 -15 0 -15 2 -14 L8 -18 L5 -12 C7 -9 10 -3 9 5 C8 15 5 22 0 23 C-5 22 -8 15 -9 5 Z" fill="#040810" />
+      <circle cx="-3" cy="-9" r="1.4" fill="#fbbf24" />
+      <circle cx="3" cy="-9" r="1.4" fill="#fbbf24" />
+    </g>
+
+    <!-- Foreground dark ridge & trees -->
+    <path d="M0 264 Q74 244 150 272 Q226 254 300 238 L300 300 L0 300 Z" fill="#03060c" />
+  </g>
+</svg>

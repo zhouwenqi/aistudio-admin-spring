@@ -106,6 +106,15 @@ const AppChart = (props: AppChartProps, ref: React.Ref<any>) => {
     }
   }, [theme])
 
+  useEffect(() => {
+    if (chartRef.current && props.option) {
+      chartRef.current.setOption({
+        ...props.option,
+        backgroundColor: '',
+      })
+    }
+  }, [props.option])
+
   useImperativeHandle(ref, () => ({
     setOption: (option: AppChartOption) => {
       if (!chartRef.current && echartsRef.current) {

@@ -1,0 +1,33 @@
+<svg width="460" height="460" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="moonBadgeGrad" cx="34%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#ffd579" />
+      <stop offset="38%" stop-color="#fb923c" />
+      <stop offset="76%" stop-color="#e36414" />
+      <stop offset="100%" stop-color="#bf4b12" />
+    </radialGradient>
+    <clipPath id="teardropClip">
+      <path d="M22.875 1H1V22.875C1 34.9563 10.7937 44.75 22.875 44.75C34.9562 44.75 44.75 34.9563 44.75 22.875C44.75 10.7937 34.9563 1 22.875 1Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Borderless harvest-moon teardrop badge -->
+  <path
+    d="M22.875 1H1V22.875C1 34.9563 10.7937 44.75 22.875 44.75C34.9562 44.75 44.75 34.9563 44.75 22.875C44.75 10.7937 34.9563 1 22.875 1Z"
+    fill="url(#moonBadgeGrad)"
+  />
+
+  <!-- Subtle organic lunar mare / crater shadows matching the moon -->
+  <g clip-path="url(#teardropClip)" fill="#a83e0b" opacity="0.2">
+    <path d="M4 11 Q12 6 18 12 Q20 19 12 22 Q5 21 3 15 Z" />
+    <circle cx="34" cy="12" r="5.5" />
+    <circle cx="37" cy="27" r="4.5" opacity="0.75" />
+    <circle cx="14" cy="36" r="4" opacity="0.7" />
+  </g>
+
+  <!-- Crisp white Warden W monogram -->
+  <path
+    d="M36.0917 31.5709C36.0917 33.3559 34.6447 34.8029 32.8597 34.8029C31.7701 34.8029 30.8073 34.2631 30.2219 33.4371L23.7184 26.9336L16.9007 33.7511C16.3098 34.3974 15.4599 34.8028 14.5152 34.8028C12.7303 34.8028 11.2833 33.3558 11.2833 31.5709V12.1791C11.2833 10.3942 12.7303 8.94713 14.5152 8.94713C16.3002 8.94713 17.7473 10.3942 17.7473 12.1791V23.7634L21.4319 20.0786L21.433 20.0776C21.6698 19.8409 21.9339 19.6486 22.2154 19.5007C23.4351 18.8597 24.9783 19.052 26.0038 20.0775L26.0069 20.0807L29.6278 23.7017V18.6431C29.6278 16.8581 31.0748 15.4111 32.8598 15.4111C34.6448 15.4111 36.0918 16.8581 36.0918 18.6431L36.0917 31.5709Z"
+    fill="#ffffff"
+  />
+</svg>

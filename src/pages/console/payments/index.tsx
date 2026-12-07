@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Container } from "@adminui-dev/antd-layout";
+import { Container, useConfigState } from "@adminui-dev/antd-layout";
 import { Button, Card, Col, Row, Segmented, Statistic, Table, message, theme } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { CheckCircleOutlined, DownloadOutlined } from "@ant-design/icons";
@@ -44,6 +44,8 @@ export default function ConsolePaymentsPage() {
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const { token } = theme.useToken();
+  const { layoutConfig } = useConfigState();
+  const isDark = layoutConfig.theme === "dark";
   const primaryPalette = useMemo(() => generate(token.colorPrimary), [token.colorPrimary]);
   const [period, setPeriod] = useState<string>("30d");
 
@@ -142,7 +144,7 @@ export default function ConsolePaymentsPage() {
       dataIndex: "net",
       align: "right",
       render: (v: number) => (
-        <span className="tabular-nums font-semibold" style={{ color: token.colorPrimary }}>
+        <span className="tabular-nums font-semibold" style={{ color: isDark ? token.colorLink : token.colorPrimary }}>
           ¥{v.toLocaleString("en-US", { minimumFractionDigits: 2 })}
         </span>
       ),

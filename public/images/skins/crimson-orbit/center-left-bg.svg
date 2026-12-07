@@ -1,0 +1,79 @@
+<svg width="760" height="800" viewBox="0 0 760 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Ultra-dark abyssal deep-space blue ambience (no Gaussian blur filters to prevent dark banding) -->
+    <radialGradient id="voidWash" cx="44%" cy="34%" r="54%">
+      <stop offset="0%" stop-color="#0d1f38" stop-opacity="0.4" />
+      <stop offset="56%" stop-color="#071122" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#03060b" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft Milky Way nebula wash in center-left upper-mid sky -->
+    <radialGradient id="nebulaDustWash" cx="42%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#102542" stop-opacity="0.26" />
+      <stop offset="54%" stop-color="#181224" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#03060b" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Faint distant ringed planetoid in center-left sky -->
+    <radialGradient id="distantPlanetoid" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#b83232" stop-opacity="0.44" />
+      <stop offset="58%" stop-color="#5c1318" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#140609" stop-opacity="0.14" />
+    </radialGradient>
+    <radialGradient id="planetoidGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.18" />
+      <stop offset="65%" stop-color="#7f1d1d" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#020305" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="asideMeteor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fecaca" stop-opacity="0.72" />
+      <stop offset="40%" stop-color="#ef4444" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="800" fill="url(#voidWash)" />
+  <rect width="760" height="800" fill="url(#nebulaDustWash)" />
+
+  <!-- Crisp pinpoint starry sky & delicate curving Milky Way dust stream -->
+  <g fill="#e2e8f0">
+    <circle cx="84" cy="112" r="1.1" opacity="0.52" />
+    <circle cx="148" cy="76" r="0.8" opacity="0.4" />
+    <circle cx="212" cy="144" r="1.2" opacity="0.58" />
+    <circle cx="118" cy="212" r="0.9" opacity="0.44" />
+    <circle cx="288" cy="94" r="1.0" opacity="0.46" />
+    <circle cx="62" cy="304" r="0.8" opacity="0.38" />
+    <circle cx="192" cy="272" r="1.1" opacity="0.48" />
+    <circle cx="348" cy="192" r="1.2" opacity="0.52" />
+    <circle cx="432" cy="142" r="0.9" opacity="0.44" />
+    <circle cx="514" cy="236" r="1.3" opacity="0.56" />
+    <circle cx="468" cy="328" r="0.9" opacity="0.4" />
+    <circle cx="584" cy="284" r="1.1" opacity="0.48" />
+    <circle cx="390" cy="412" r="0.8" opacity="0.36" />
+    <circle cx="276" cy="378" r="0.9" opacity="0.38" />
+    <!-- Subtle Milky Way star-dust specks -->
+    <circle cx="242" cy="348" r="0.6" opacity="0.34" />
+    <circle cx="268" cy="324" r="0.7" opacity="0.38" />
+    <circle cx="304" cy="296" r="0.6" opacity="0.36" />
+    <circle cx="338" cy="274" r="0.7" opacity="0.4" />
+    <circle cx="372" cy="248" r="0.6" opacity="0.34" />
+    <circle cx="408" cy="222" r="0.7" opacity="0.38" />
+    <circle cx="446" cy="198" r="0.6" opacity="0.36" />
+    <circle cx="484" cy="176" r="0.7" opacity="0.4" />
+    <!-- Crisp 4-point starlight sparkles -->
+    <path d="M514 230 L515.1 233.9 L519 235 L515.1 236.1 L514 240 L512.9 236.1 L509 235 L512.9 233.9 Z" fill="#f8fafc" opacity="0.7" />
+    <path d="M212 138 L213.1 141.1 L216.2 142.2 L213.1 143.3 L212 146.4 L210.9 143.3 L207.8 142.2 L210.9 141.1 Z" fill="#dbeafe" opacity="0.62" />
+  </g>
+
+  <!-- Faint, softly faded distant ringed planetoid in center-left sky -->
+  <g>
+    <circle cx="298" cy="244" r="52" fill="url(#planetoidGlow)" />
+    <ellipse cx="298" cy="244" rx="36" ry="9" transform="rotate(-18 298 244)" stroke="#f87171" stroke-opacity="0.2" stroke-width="1.2" />
+    <circle cx="298" cy="244" r="16" fill="url(#distantPlanetoid)" />
+    <path d="M264 255 A36 9 -18 0 0 332 233" stroke="#fca5a5" stroke-opacity="0.26" stroke-width="1.1" fill="none" />
+  </g>
+
+  <!-- Single sleek distant vertical crimson meteor streak -->
+  <rect x="172" y="182" width="2.0" height="58" rx="1.0" fill="url(#asideMeteor)" opacity="0.68" />
+</svg>

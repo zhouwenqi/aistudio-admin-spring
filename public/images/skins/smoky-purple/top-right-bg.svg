@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" fill="none">
+  <defs>
+    <radialGradient id="sp-tr-glow" cx="80%" cy="24%" r="68%">
+      <stop offset="0%" stop-color="#e9d8f4" stop-opacity="0.64" />
+      <stop offset="36%" stop-color="#cab0df" stop-opacity="0.30" />
+      <stop offset="72%" stop-color="#8b6ba8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#f5f1f8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sp-moon-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fdf4fc" stop-opacity="0.92" />
+      <stop offset="56%" stop-color="#f5dff7" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#e5cef0" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sp-moon-disc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8fe" stop-opacity="0.96" />
+      <stop offset="65%" stop-color="#f4dff7" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#e3c7ec" stop-opacity="0.82" />
+    </linearGradient>
+    <linearGradient id="sp-mtn-far" x1="600" y1="130" x2="960" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bda6d4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7c5d9e" stop-opacity="0.36" />
+    </linearGradient>
+    <linearGradient id="sp-mtn-mid" x1="520" y1="160" x2="960" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9b7cb9" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#5d407d" stop-opacity="0.34" />
+    </linearGradient>
+    <radialGradient id="sp-mist-band" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5f1f8" stop-opacity="0.72" />
+      <stop offset="65%" stop-color="#efe8f5" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#f5f1f8" stop-opacity="0" />
+    </radialGradient>
+    <mask id="sp-tr-mask">
+      <radialGradient id="sp-tr-mask-grad" cx="80%" cy="22%" r="72%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="58%" stop-color="white" stop-opacity="0.80" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="960" height="400" fill="url(#sp-tr-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#sp-tr-mask)">
+    <rect width="960" height="400" fill="url(#sp-tr-glow)" />
+
+    <!-- Soft luminous pale lilac moon / misty sun orb -->
+    <circle cx="792" cy="116" r="88" fill="url(#sp-moon-halo)" />
+    <circle cx="792" cy="116" r="46" fill="url(#sp-moon-disc)" />
+
+    <!-- Soaring birds crossing the glowing orb -->
+    <g fill="#452c63" fill-opacity="0.82">
+      <!-- Center soaring bird -->
+      <path d="M784,128 C792,123 798,125 802,127 C806,125 812,123 820,127 C813,128 806,128 802,131 C798,128 791,128 784,128 Z" />
+      <!-- Upper-left banking bird -->
+      <path d="M770,104 C774,97 779,95 782,92 C780,98 780,102 782,107 C778,105 774,104 770,104 Z" />
+      <!-- Far-left gliding bird -->
+      <path d="M746,112 C751,108 756,109 758,111 C761,109 765,109 768,112 C764,112 760,112 758,114 C755,112 751,112 746,112 Z" />
+      <!-- Upper-right silhouette bird -->
+      <path d="M830,90 C834,88 837,89 839,91 C841,89 843,89 845,91 C842,91 840,93 839,96 C837,93 834,91 830,90 Z" />
+    </g>
+
+    <!-- Distant misty mountain valley silhouettes -->
+    <path d="M470,220 L535,172 L578,194 L640,248 L705,274 L768,246 L836,204 L912,162 L965,186 L965,390 L470,390 Z" fill="url(#sp-mtn-far)" />
+    <path d="M560,305 L635,268 L708,296 L792,258 L874,218 L965,192 L965,390 L560,390 Z" fill="url(#sp-mtn-mid)" />
+
+    <!-- Layered smoky fog banks drifting across the valley -->
+    <ellipse cx="755" cy="285" rx="220" ry="62" fill="url(#sp-mist-band)" />
+    <ellipse cx="890" cy="245" rx="165" ry="48" fill="url(#sp-mist-band)" />
+    <ellipse cx="620" cy="272" rx="180" ry="54" fill="url(#sp-mist-band)" />
+  </g>
+</svg>

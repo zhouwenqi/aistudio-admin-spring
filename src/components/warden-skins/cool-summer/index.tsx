@@ -46,6 +46,7 @@ const skin: ThemeSkin = {
   label: "CoolSummer",
   author: "Gemini",
   description: "Refreshing sky-blue lagoon ripples, sailboat, sea coral & ice-crystal theme",
+  publishDate: "2026/12/7 08:40",
   skinType: "custom",
   layoutConfig: {
     theme: "light",

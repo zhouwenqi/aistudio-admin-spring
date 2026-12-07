@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="sp-tile-bg" x1="150" y1="0" x2="150" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3ecf7" />
+      <stop offset="48%" stop-color="#c4add8" />
+      <stop offset="100%" stop-color="#533772" />
+    </linearGradient>
+    <radialGradient id="sp-tile-orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff6fe" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#eed5f2" stop-opacity="0.80" />
+    </radialGradient>
+    <g id="sp-tile-pine">
+      <path d="M0,0 L4,14 L1,13 L8,28 L3,26 L12,46 L5,43 L16,66 L8,62 L21,88 L-21,88 L-8,62 L-16,66 L-5,43 L-12,46 L-3,26 L-8,28 L-1,13 L-4,14 Z" />
+    </g>
+  </defs>
+  <rect width="300" height="300" fill="url(#sp-tile-bg)" />
+
+  <!-- Distant misty mountain valley -->
+  <path d="M0,126 L44,102 L104,138 L162,172 L228,136 L300,108 L300,300 L0,300 Z" fill="#9a7cb9" fill-opacity="0.45" />
+
+  <!-- Luminous pale lilac moon orb & soaring birds -->
+  <circle cx="196" cy="84" r="32" fill="url(#sp-tile-orb)" />
+  <g fill="#3e2658">
+    <path d="M188,92 C193,88 197,90 200,92 C203,90 207,88 212,92 C207,92 202,93 200,95 C197,93 192,92 188,92 Z" />
+    <path d="M174,78 C178,75 181,76 183,78 C185,76 188,75 190,78 C187,78 184,79 183,80 C181,79 177,78 174,78 Z" />
+  </g>
+
+  <!-- Valley fog haze -->
+  <ellipse cx="195" cy="204" rx="140" ry="38" fill="#f5eff9" fill-opacity="0.58" />
+
+  <!-- Layered smoky-purple pine silhouettes -->
+  <g fill="#533772" fill-opacity="0.72">
+    <use href="#sp-tile-pine" transform="translate(22, 166) scale(1.10)" />
+    <use href="#sp-tile-pine" transform="translate(64, 180) scale(0.95)" />
+    <use href="#sp-tile-pine" transform="translate(106, 198) scale(0.86)" />
+    <use href="#sp-tile-pine" transform="translate(216, 212) scale(0.82)" />
+    <use href="#sp-tile-pine" transform="translate(262, 196) scale(0.96)" />
+  </g>
+  <g fill="#3a2354" fill-opacity="0.88">
+    <use href="#sp-tile-pine" transform="translate(42, 212) scale(1.05)" />
+    <use href="#sp-tile-pine" transform="translate(94, 224) scale(0.92)" />
+    <use href="#sp-tile-pine" transform="translate(150, 236) scale(0.82)" />
+    <use href="#sp-tile-pine" transform="translate(244, 226) scale(0.92)" />
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Card, Col, Form, Input, List, Modal, Row, Tree, message, theme } from "antd";
+import { Button, Card, Col, Form, Input, Listy, Modal, Row, Tree, message, theme } from "antd";
 import type { TreeDataNode } from "antd";
 import { PlusOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -156,32 +156,33 @@ export default function SystemRolesPage() {
       <Row gutter={[16, 16]}>
         <Col xs={24} lg={10}>
           <Card size="small">
-            <List
-              dataSource={roles}
-              renderItem={(item) => {
+            <Listy
+              items={roles}
+              rowKey="id"
+              rowHoverable={false}
+              itemRender={(item) => {
                 const isSelected = item.id === activeRole.id;
                 return (
-                  <List.Item
+                  <div
                     onClick={() => setSelectedId(item.id)}
                     style={{
                       cursor: "pointer",
                       padding: "12px",
                       borderRadius: "8px",
                       background: isSelected ? token.colorPrimaryBg : "transparent",
+                      transition: "background 0.2s",
                     }}
                   >
-                    <List.Item.Meta
-                      title={
-                        <div style={{ display: "flex", justifyContent: "space-between" }}>
-                          <span style={{ fontWeight: 600 }}>{isZh ? item.nameZh : item.nameEn}</span>
-                          <span className="tabular-nums text-xs" style={{ opacity: 0.65 }}>
-                            {item.memberCount} {isZh ? "人" : "members"}
-                          </span>
-                        </div>
-                      }
-                      description={<span style={{ fontSize: "12px" }}>{isZh ? item.descZh : item.descEn}</span>}
-                    />
-                  </List.Item>
+                    <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "4px" }}>
+                      <span style={{ fontWeight: 600 }}>{isZh ? item.nameZh : item.nameEn}</span>
+                      <span className="tabular-nums text-xs" style={{ opacity: 0.65 }}>
+                        {item.memberCount} {isZh ? "人" : "members"}
+                      </span>
+                    </div>
+                    <div style={{ fontSize: "12px", color: token.colorTextSecondary }}>
+                      {isZh ? item.descZh : item.descEn}
+                    </div>
+                  </div>
                 );
               }}
             />

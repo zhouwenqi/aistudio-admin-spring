@@ -44,7 +44,7 @@ const ImageBackground = () => {
 const skin: ThemeSkin = {
   name: "pinkRomance",
   label: "PinkRomance",
-  author: "Getmini",
+  author: "Gemini",
   description: "Romantic sakura & rose silk light wave effect",
   publishDate:"2026/12/3 02:28",
   skinType: "custom",

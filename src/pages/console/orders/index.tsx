@@ -250,10 +250,10 @@ export default function ConsoleOrdersPage() {
         open={Boolean(activeOrder)}
         onClose={() => setActiveOrder(null)}
         title={intl.formatMessage({ id: "orders.drawer.title" })}
-        width={480}
+        size={480}
       >
         {activeOrder ? (
-          <Space direction="vertical" size="middle" style={{ width: "100%" }}>
+          <Space orientation="vertical" size="middle" style={{ width: "100%" }}>
             <Descriptions column={1} bordered size="small">
               <Descriptions.Item label={intl.formatMessage({ id: "orders.col.orderNo" })}>
                 <span className="font-mono-num">{activeOrder.orderNo}</span>

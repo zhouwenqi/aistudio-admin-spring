@@ -1,0 +1,71 @@
+<svg width="460" height="460" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="crimsonPlanetLogoGrad" cx="30%" cy="26%" r="78%">
+      <stop offset="0%" stop-color="#ffb894" />
+      <stop offset="28%" stop-color="#f25c47" />
+      <stop offset="68%" stop-color="#c82323" />
+      <stop offset="100%" stop-color="#690e12" />
+    </radialGradient>
+    <radialGradient id="logoMareSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b0508" stop-opacity="0.56" />
+      <stop offset="56%" stop-color="#6b0f12" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6b0f12" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="logoDustGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd5bd" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#f97352" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f97352" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="logoShadowEdge" cx="30%" cy="28%" r="74%">
+      <stop offset="52%" stop-color="#220406" stop-opacity="0" />
+      <stop offset="100%" stop-color="#140203" stop-opacity="0.56" />
+    </radialGradient>
+    <filter id="logoNoise" x="-15%" y="-15%" width="130%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.11" numOctaves="3" seed="17" result="noise" />
+      <feColorMatrix
+        type="matrix"
+        values="
+          0 0 0 0 0.24
+          0 0 0 0 0.03
+          0 0 0 0 0.04
+          0 0 0 0.45 0"
+        in="noise"
+        result="rustNoise"
+      />
+      <feGaussianBlur stdDeviation="0.55" in="rustNoise" />
+    </filter>
+    <filter id="logoSoftBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.0" />
+    </filter>
+    <clipPath id="teardropClip">
+      <path d="M22.875 1H1V22.875C1 34.9563 10.7937 44.75 22.875 44.75C34.9562 44.75 44.75 34.9563 44.75 22.875C44.75 10.7937 34.9563 1 22.875 1Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Borderless crimson planet teardrop badge -->
+  <path
+    d="M22.875 1H1V22.875C1 34.9563 10.7937 44.75 22.875 44.75C34.9562 44.75 44.75 34.9563 44.75 22.875C44.75 10.7937 34.9563 1 22.875 1Z"
+    fill="url(#crimsonPlanetLogoGrad)"
+  />
+
+  <!-- Soft organic fractal geology & feathered planetary marbling -->
+  <g clip-path="url(#teardropClip)">
+    <rect x="0" y="0" width="46" height="46" filter="url(#logoNoise)" opacity="0.72" />
+    <g filter="url(#logoSoftBlur)">
+      <ellipse cx="35" cy="24" rx="12" ry="16" transform="rotate(-16 35 24)" fill="url(#logoMareSoft)" />
+      <ellipse cx="10" cy="34" rx="11" ry="8" transform="rotate(22 10 34)" fill="url(#logoMareSoft)" opacity="0.72" />
+      <ellipse cx="12" cy="10" rx="10" ry="6" transform="rotate(-18 12 10)" fill="url(#logoDustGlow)" />
+      <circle cx="34" cy="10" r="2.6" fill="#5c0d10" opacity="0.22" />
+    </g>
+    <path
+      d="M22.875 1H1V22.875C1 34.9563 10.7937 44.75 22.875 44.75C34.9562 44.75 44.75 34.9563 44.75 22.875C44.75 10.7937 34.9563 1 22.875 1Z"
+      fill="url(#logoShadowEdge)"
+    />
+  </g>
+
+  <!-- Crisp white Warden W monogram -->
+  <path
+    d="M36.0917 31.5709C36.0917 33.3559 34.6447 34.8029 32.8597 34.8029C31.7701 34.8029 30.8073 34.2631 30.2219 33.4371L23.7184 26.9336L16.9007 33.7511C16.3098 34.3974 15.4599 34.8028 14.5152 34.8028C12.7303 34.8028 11.2833 33.3558 11.2833 31.5709V12.1791C11.2833 10.3942 12.7303 8.94713 14.5152 8.94713C16.3002 8.94713 17.7473 10.3942 17.7473 12.1791V23.7634L21.4319 20.0786L21.433 20.0776C21.6698 19.8409 21.9339 19.6486 22.2154 19.5007C23.4351 18.8597 24.9783 19.052 26.0038 20.0775L26.0069 20.0807L29.6278 23.7017V18.6431C29.6278 16.8581 31.0748 15.4111 32.8598 15.4111C34.6448 15.4111 36.0918 16.8581 36.0918 18.6431L36.0917 31.5709Z"
+    fill="#ffffff"
+  />
+</svg>

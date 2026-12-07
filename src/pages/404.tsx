@@ -1,4 +1,4 @@
-import { Result, Button, ConfigProvider, Flex } from "antd";
+import { Result, Button, ConfigProvider, Flex, theme } from "antd";
 import { useNavigate } from "react-router";
 
 export default function NotFound() {
@@ -7,16 +7,24 @@ export default function NotFound() {
   return (
     <ConfigProvider
       theme={{
+        algorithm: theme.darkAlgorithm,
         token: {
-          colorPrimary: "#027ac0",
-          colorLink: "#0284c7",
-          colorBgBase: "#edf8ff",
-          colorTextBase: "#0a2540",
+          colorPrimary: "#c82323",
+          colorLink: "#f87171",
+          colorBgBase: "#030508",
+          colorTextBase: "#edeff3",
+          colorBgContainer: "#090c12",
+          colorBorder: "#1b212c",
         },
       }}
     >
       <Flex
-        style={{ width: "100vw", height: "100vh", background: "#edf8ff" }}
+        style={{
+          width: "100vw",
+          height: "100vh",
+          background:
+            "radial-gradient(circle at 60% 36%, rgba(127, 29, 29, 0.16), transparent 52%), #030508",
+        }}
         align="center"
         justify="center"
       >

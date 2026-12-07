@@ -1,5 +1,5 @@
 import { LockOutlined, UserOutlined } from "@ant-design/icons";
-import { Button, Card, Checkbox, ConfigProvider, Form, Input, message } from "antd";
+import { Button, Card, Checkbox, ConfigProvider, Form, Input, message, theme } from "antd";
 import { useState } from "react";
 import { IntlProvider, useIntl } from "react-intl";
 import { useNavigate } from "react-router";
@@ -30,7 +30,7 @@ function LoginForm() {
         justifyContent: "center",
         padding: "24px",
         background:
-          "radial-gradient(circle at 85% 15%, rgba(14, 165, 233, 0.16), transparent 45%), radial-gradient(circle at 12% 85%, rgba(125, 211, 252, 0.28), transparent 42%), #edf8ff",
+          "radial-gradient(circle at 72% 24%, rgba(185, 28, 28, 0.16), transparent 38%), radial-gradient(circle at 30% 66%, rgba(14, 33, 60, 0.34), transparent 52%), linear-gradient(180deg, #03060b 0%, #06101e 52%, #03060c 100%)",
       }}
     >
       <Card
@@ -38,16 +38,18 @@ function LoginForm() {
           width: "100%",
           maxWidth: "400px",
           borderRadius: "12px",
-          borderColor: "rgba(2, 122, 192, 0.18)",
+          background: "rgba(11, 13, 17, 0.9)",
+          borderColor: "#23252d",
+          backdropFilter: "blur(12px)",
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "24px" }}>
-          <WardenLogo size={40} color="#027ac0" />
+          <WardenLogo size={40} linearColor={["#ef4444", "#7f1d1d"]} />
           <div>
-            <h1 style={{ margin: 0, fontSize: "20px", fontWeight: 700, color: "#0a2540" }}>
+            <h1 style={{ margin: 0, fontSize: "20px", fontWeight: 700, color: "#f2f0ee" }}>
               {intl.formatMessage({ id: "login.title" })}
             </h1>
-            <p style={{ margin: "2px 0 0", fontSize: "13px", color: "#3d6280" }}>
+            <p style={{ margin: "2px 0 0", fontSize: "13px", color: "#a1a1aa" }}>
               {intl.formatMessage({ id: "login.subtitle" })}
             </p>
           </div>
@@ -99,11 +101,14 @@ export default function LoginPage() {
   return (
     <ConfigProvider
       theme={{
+        algorithm: theme.darkAlgorithm,
         token: {
-          colorPrimary: "#027ac0",
-          colorLink: "#0284c7",
-          colorBgBase: "#edf8ff",
-          colorTextBase: "#0a2540",
+          colorPrimary: "#c82323",
+          colorLink: "#f87171",
+          colorBgBase: "#050609",
+          colorTextBase: "#f2f0ee",
+          colorBgContainer: "#0b0d11",
+          colorBorder: "#23252d",
         },
       }}
     >

@@ -243,10 +243,10 @@ export default function ConsoleMessagesPage() {
         open={Boolean(activeMsg)}
         onClose={() => setActiveMsg(null)}
         title={activeMsg ? (isZh ? activeMsg.titleZh : activeMsg.titleEn) : ""}
-        width={480}
+        size={480}
       >
         {activeMsg ? (
-          <Space direction="vertical" size="middle" style={{ width: "100%" }}>
+          <Space orientation="vertical" size="middle" style={{ width: "100%" }}>
             <div className="tabular-nums text-xs" style={{ opacity: 0.7 }}>
               {activeMsg.id} · {activeMsg.sender} · {activeMsg.time}
             </div>

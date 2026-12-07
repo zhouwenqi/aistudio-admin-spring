@@ -1,6 +1,6 @@
 import { useMemo } from "react";
-import { Container } from "@adminui-dev/antd-layout";
-import { Button, Card, Col, List, Row, Statistic, theme } from "antd";
+import { Container, useConfigState } from "@adminui-dev/antd-layout";
+import { Button, Card, Col, Listy, Row, Statistic, theme } from "antd";
 import {
   ArrowUpOutlined,
   BellOutlined,
@@ -20,6 +20,8 @@ export default function WelcomePage() {
   const intl = useIntl();
   const navigate = useNavigate();
   const { token } = theme.useToken();
+  const { layoutConfig } = useConfigState();
+  const isDark = layoutConfig.theme === "dark";
   const isZh = intl.locale.startsWith("zh");
   const primaryPalette = useMemo(() => generate(token.colorPrimary), [token.colorPrimary]);
 
@@ -72,16 +74,20 @@ export default function WelcomePage() {
           smooth: true,
           yAxisIndex: 1,
           itemStyle: {
-            color: ["#c2410c", "#c64113", "#8b4513"].includes(token.colorPrimary.toLowerCase())
-              ? "#0f766e"
-              : "#d97706",
+            color: isDark
+              ? layoutConfig.skinName === "crimsonOrbit" || layoutConfig.primaryColor?.toLowerCase() === "#c82323"
+                ? "#f59e0b"
+                : "#38bdf8"
+              : ["#c2410c", "#c64113", "#8b4513"].includes(token.colorPrimary.toLowerCase())
+                ? "#0f766e"
+                : "#d97706",
           },
           lineStyle: { width: 2.5 },
           data: [920, 1040, 1130, 995, 1260, 1390, 1340, 1480, 1590, 1510, 1680, 1810, 1740, 1924],
         },
       ],
     }),
-    [intl, token.colorPrimary]
+    [intl, token.colorPrimary, isDark, layoutConfig.skinName, layoutConfig.primaryColor]
   );
 
   const channelOption = useMemo<AppChartOption>(
@@ -235,27 +241,41 @@ export default function WelcomePage() {
         </Col>
         <Col xs={24} lg={14}>
           <Card title={intl.formatMessage({ id: "welcome.activity.title" })} size="small">
-            <List
-              size="small"
-              dataSource={activities}
-              renderItem={(item) => (
-                <List.Item
-                  actions={[
-                    <Button
-                      key="go"
-                      type="link"
-                      size="small"
-                      onClick={() => navigate(item.target)}
-                    >
-                      {intl.formatMessage({ id: "global.viewDetail" })}
-                    </Button>,
-                  ]}
+            <Listy
+              items={activities}
+              rowKey="target"
+              rowHoverable={false}
+              styles={{
+                item: {
+                  padding: "10px 0",
+                  borderBottom: `1px solid ${token.colorBorderSecondary}`,
+                },
+              }}
+              itemRender={(item) => (
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    gap: "12px",
+                    width: "100%",
+                  }}
                 >
-                  <List.Item.Meta
-                    title={<span style={{ fontSize: "13px", fontWeight: 500 }}>{item.title}</span>}
-                    description={<span style={{ fontSize: "12px" }} className="tabular-nums">{item.time}</span>}
-                  />
-                </List.Item>
+                  <div style={{ minWidth: 0 }}>
+                    <div style={{ fontSize: "13px", fontWeight: 500 }}>{item.title}</div>
+                    <div style={{ fontSize: "12px", color: token.colorTextSecondary }} className="tabular-nums">
+                      {item.time}
+                    </div>
+                  </div>
+                  <Button
+                    type="link"
+                    size="small"
+                    onClick={() => navigate(item.target)}
+                    style={{ flexShrink: 0 }}
+                  >
+                    {intl.formatMessage({ id: "global.viewDetail" })}
+                  </Button>
+                </div>
               )}
             />
           </Card>

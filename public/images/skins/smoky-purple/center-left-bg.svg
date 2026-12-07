@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="800" viewBox="0 0 760 800" fill="none">
+  <defs>
+    <radialGradient id="sp-cl-glow" cx="34%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#b99bd6" stop-opacity="0.24" />
+      <stop offset="46%" stop-color="#dfd0ee" stop-opacity="0.18" />
+      <stop offset="78%" stop-color="#ede4f5" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f5f1f8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sp-cl-fog" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.62" />
+      <stop offset="65%" stop-color="#f2eaf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#f5f1f8" stop-opacity="0" />
+    </radialGradient>
+    <mask id="sp-cl-mask">
+      <radialGradient id="sp-cl-mask-grad" cx="38%" cy="44%" r="54%">
+        <stop offset="0%" stop-color="white" stop-opacity="1" />
+        <stop offset="64%" stop-color="white" stop-opacity="0.72" />
+        <stop offset="100%" stop-color="white" stop-opacity="0" />
+      </radialGradient>
+      <rect width="760" height="800" fill="url(#sp-cl-mask-grad)" />
+    </mask>
+  </defs>
+  <g mask="url(#sp-cl-mask)">
+    <rect width="760" height="800" fill="url(#sp-cl-glow)" />
+
+    <!-- Faint distant misty mountain ridge behind frosted sidebar -->
+    <path d="M80,460 L195,388 L284,424 L375,374 L485,438 L485,620 L80,620 Z" fill="#8b6ba8" fill-opacity="0.12" />
+
+    <!-- Soft drifting valley mist banks -->
+    <ellipse cx="265" cy="310" rx="185" ry="64" fill="url(#sp-cl-fog)" />
+    <ellipse cx="215" cy="490" rx="205" ry="72" fill="url(#sp-cl-fog)" />
+    <ellipse cx="320" cy="600" rx="170" ry="56" fill="url(#sp-cl-fog)" />
+
+    <!-- Distant gliding birds in smoky twilight mist -->
+    <g fill="#5b3e7c" fill-opacity="0.42">
+      <path d="M226,248 C233,244 238,245 241,248 C244,245 249,244 256,248 C250,248 244,249 241,252 C238,249 232,248 226,248 Z" />
+      <path d="M274,232 C278,229 282,230 284,232 C286,230 290,229 294,232 C290,232 286,233 284,235 C282,233 278,232 274,232 Z" />
+    </g>
+  </g>
+</svg>

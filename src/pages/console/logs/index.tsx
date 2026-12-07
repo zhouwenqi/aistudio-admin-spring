@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Descriptions, Drawer, Input, Select, Space, Table, Tag, message } from "antd";
+import { Button, Descriptions, Drawer, Input, Select, Space, Table, Tag, message, theme } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { DownloadOutlined, ReloadOutlined, SearchOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -88,6 +88,7 @@ const LOG_DATA: LogEntry[] = [
 export default function ConsoleLogsPage() {
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
+  const { token } = theme.useToken();
   const [level, setLevel] = useState<string>("ALL");
   const [service, setService] = useState<string>("ALL");
   const [keyword, setKeyword] = useState("");
@@ -159,7 +160,7 @@ export default function ConsoleLogsPage() {
       align: "right",
       width: 110,
       render: (ms: number) => (
-        <span className="tabular-nums" style={{ color: ms > 500 ? "#c64113" : undefined }}>
+        <span className="tabular-nums" style={{ color: ms > 500 ? token.colorError : undefined }}>
           {ms} ms
         </span>
       ),
@@ -255,10 +256,10 @@ export default function ConsoleLogsPage() {
         open={Boolean(activeLog)}
         onClose={() => setActiveLog(null)}
         title={intl.formatMessage({ id: "logs.drawer.title" })}
-        width={520}
+        size={520}
       >
         {activeLog ? (
-          <Space direction="vertical" size="middle" style={{ width: "100%" }}>
+          <Space orientation="vertical" size="middle" style={{ width: "100%" }}>
             <Descriptions column={1} bordered size="small">
               <Descriptions.Item label={intl.formatMessage({ id: "logs.col.traceId" })}>
                 <span className="font-mono-num">{activeLog.traceId}</span>
@@ -280,7 +281,7 @@ export default function ConsoleLogsPage() {
               style={{
                 padding: "12px",
                 borderRadius: "8px",
-                background: "rgba(0,0,0,0.04)",
+                background: token.colorFillAlter,
                 fontSize: "12px",
                 overflowX: "auto",
                 margin: 0,
