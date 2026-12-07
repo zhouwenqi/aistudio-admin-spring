@@ -40,7 +40,7 @@
       <circle cx="250" cy="366" r="154" />
     </clipPath>
     <clipPath id="tileClip">
-      <rect width="300" height="300" rx="28" />
+      <rect width="300" height="300" />
     </clipPath>
   </defs>
 
