@@ -44,8 +44,9 @@ const ImageBackground = () => {
 const skin: ThemeSkin = {
   name: "winterFrost",
   label: "WinterFrost",
-  author: "admin-spring",
+  author: "Gemini",
   description: "Crisp arctic snowflakes, alpine snow-capped peaks & frosted pine theme",
+  publishDate:"2026/12/7 02:48",
   skinType: "custom",
   layoutConfig: {
     theme: "light",

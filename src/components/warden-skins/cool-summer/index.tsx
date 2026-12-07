@@ -44,7 +44,7 @@ const ImageBackground = () => {
 const skin: ThemeSkin = {
   name: "coolSummer",
   label: "CoolSummer",
-  author: "admin-spring",
+  author: "Gemini",
   description: "Refreshing sky-blue lagoon ripples, sailboat, sea coral & ice-crystal theme",
   skinType: "custom",
   layoutConfig: {

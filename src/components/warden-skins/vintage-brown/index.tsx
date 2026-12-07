@@ -44,8 +44,9 @@ const ImageBackground = () => {
 const skin: ThemeSkin = {
   name: "vintageBrown",
   label: "VintageBrown",
-  author: "admin-spring",
+  author: "Gemini",
   description: "Warm vintage walnut & parchment wave effect",
+  publishDate:"2026/12/4 05:32",
   skinType: "custom",
   layoutConfig: {
     theme: "light",
@@ -57,7 +58,6 @@ const skin: ThemeSkin = {
     headerBlur: true,
     largeBrand: true,
     containerBlur: true,
-    hideTitle: true,
     menuItemSelectColor: "primary",
   },
   antdToken: {

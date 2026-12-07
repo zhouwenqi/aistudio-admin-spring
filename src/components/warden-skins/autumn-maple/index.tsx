@@ -44,8 +44,9 @@ const ImageBackground = () => {
 const skin: ThemeSkin = {
   name: "autumnMaple",
   label: "AutumnMaple",
-  author: "admin-spring",
+  author: "Gemini",
   description: "Crisp autumn maple leaves, golden ginkgo, wheat & acorns theme",
+  publishDate: "2026/12/7 02:32",
   skinType: "custom",
   layoutConfig: {
     theme: "light",

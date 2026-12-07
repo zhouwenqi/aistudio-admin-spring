@@ -44,8 +44,9 @@ const ImageBackground = () => {
 const skin: ThemeSkin = {
   name: "springVitality",
   label: "SpringVitality",
-  author: "admin-spring",
+  author: "Gemini",
   description: "Vibrant spring meadow, sunbeams, and botanical foliage theme",
+  publishDate:"2026/12/6 01:43",
   skinType: "custom",
   layoutConfig: {
     theme: "light",
@@ -57,7 +58,6 @@ const skin: ThemeSkin = {
     headerBlur: true,
     largeBrand: true,
     containerBlur: true,
-    hideTitle: true,
     menuItemSelectColor: "primary",
   },
   antdToken: {

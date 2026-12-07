@@ -44,8 +44,9 @@ const ImageBackground = () => {
 const skin: ThemeSkin = {
   name: "pinkRomance",
   label: "PinkRomance",
-  author: "admin-spring",
+  author: "Getmini",
   description: "Romantic sakura & rose silk light wave effect",
+  publishDate:"2026/12/3 02:28",
   skinType: "custom",
   layoutConfig: {
     theme: "light",
@@ -57,7 +58,6 @@ const skin: ThemeSkin = {
     headerBlur: true,
     largeBrand: true,
     containerBlur: true,
-    hideTitle: true,
     menuItemSelectColor: "primary",
   },
   antdToken: {

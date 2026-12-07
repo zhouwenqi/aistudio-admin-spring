@@ -11,7 +11,7 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "@adminui-dev/antd-layout": "^1.10.3",
+    "@adminui-dev/antd-layout": "^1.11.0",
     "@ant-design/colors": "^8.0.1",
     "@ant-design/icons": "^6.3.4",
     "@google/genai": "^2.4.0",
