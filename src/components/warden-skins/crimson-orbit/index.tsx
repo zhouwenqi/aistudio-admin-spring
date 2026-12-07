@@ -8,7 +8,7 @@ const skinBgStyles: React.CSSProperties = {
   position: "absolute",
   inset: "0",
   background:
-    "radial-gradient(circle at 82% 24%, rgba(127, 29, 29, 0.2) 0%, rgba(12, 26, 48, 0.28) 38%, rgba(4, 8, 16, 0.92) 78%, #03060b 100%), radial-gradient(circle at 62% 52%, rgba(14, 33, 60, 0.32) 0%, rgba(7, 16, 30, 0.16) 46%, transparent 74%), radial-gradient(circle at 26% 36%, rgba(11, 25, 46, 0.26) 0%, transparent 56%), linear-gradient(180deg, #03060b 0%, #06101e 50%, #03060c 100%)",
+    "radial-gradient(circle at 82% 24%, rgba(127, 29, 29, 0.2) 0%, rgb(26 29 35 / 28%) 38%, rgba(4, 8, 16, 0.92) 78%, rgb(3, 6, 11) 100%), radial-gradient(circle at 62% 52%, rgba(14, 33, 60, 0.32) 0%, rgba(7, 16, 30, 0.16) 46%, transparent 74%), radial-gradient(circle at 26% 36%, rgba(11, 25, 46, 0.26) 0%, transparent 56%), linear-gradient(rgb(3, 6, 11) 0%, rgb(6, 16, 30) 50%, rgb(3, 6, 12) 100%);",
 };
 
 const imgStyles: React.CSSProperties = {
