@@ -21,7 +21,7 @@
       <stop offset="100%" stop-color="#040811" stop-opacity="0" />
     </radialGradient>
     <clipPath id="tileClip">
-      <rect width="300" height="300" rx="28" />
+      <rect width="300" height="300" />
     </clipPath>
   </defs>
 
