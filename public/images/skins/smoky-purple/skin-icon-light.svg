@@ -9,6 +9,11 @@
       <stop offset="0%" stop-color="#fff6fe" stop-opacity="0.95" />
       <stop offset="100%" stop-color="#eed5f2" stop-opacity="0.80" />
     </radialGradient>
+    <radialGradient id="sp-tile-fog" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5eff9" stop-opacity="0.75" />
+      <stop offset="55%" stop-color="#f5eff9" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#f5eff9" stop-opacity="0" />
+    </radialGradient>
     <g id="sp-tile-pine">
       <path d="M0,0 L4,14 L1,13 L8,28 L3,26 L12,46 L5,43 L16,66 L8,62 L21,88 L-21,88 L-8,62 L-16,66 L-5,43 L-12,46 L-3,26 L-8,28 L-1,13 L-4,14 Z" />
     </g>
@@ -26,7 +31,7 @@
   </g>
 
   <!-- Valley fog haze -->
-  <ellipse cx="195" cy="204" rx="140" ry="38" fill="#f5eff9" fill-opacity="0.58" />
+  <ellipse cx="195" cy="204" rx="150" ry="44" fill="url(#sp-tile-fog)" />
 
   <!-- Layered smoky-purple pine silhouettes -->
   <g fill="#533772" fill-opacity="0.72">
