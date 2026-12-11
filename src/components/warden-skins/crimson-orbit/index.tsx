@@ -56,7 +56,7 @@ const skin: ThemeSkin = {
   description:
     "Deep-space obsidian void, colossal rising crimson Mars horizon, falling meteor streaks & rocky ridge explorer dark theme",
   publishDate: "2026/12/7 17:00",
-  skinType: "dark",
+  skinType: "custom",
   layoutConfig: {
     theme: "dark",
     primaryColor: "#c82323",

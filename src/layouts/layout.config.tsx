@@ -2,7 +2,7 @@ import type { LayoutConfig } from "@adminui-dev/antd-layout";
 
 export const layoutConfig: LayoutConfig = {
   theme: "dark",
-  skinName: "crimsonOrbit",
+  skinName: "smokyPurple",
   primaryColor: "#c82323",
   colorLink: "#f87171",
   layoutType: "leftMenu",
