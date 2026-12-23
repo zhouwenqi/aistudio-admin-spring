@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Card, Col, Descriptions, Form, Input, Modal, Row, Tree, message } from "antd";
+import { App, Button, Card, Col, Descriptions, Form, Input, Modal, Row, Tree } from "antd";
 import { PlusOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
 import { PageHeader } from "@/components/PageHeader";
@@ -27,6 +27,7 @@ const INITIAL_DEPTS: DepartmentNode[] = [
 ];
 
 export default function SystemDepartmentsPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const [depts, setDepts] = useState<DepartmentNode[]>(INITIAL_DEPTS);

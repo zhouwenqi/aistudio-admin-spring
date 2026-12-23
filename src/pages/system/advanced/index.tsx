@@ -1,9 +1,10 @@
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Card, Form, Input, InputNumber, Select, Space, Switch, Tabs, message } from "antd";
+import { App, Button, Card, Form, Input, InputNumber, Select, Space, Switch, Tabs } from "antd";
 import { useIntl } from "react-intl";
 import { PageHeader } from "@/components/PageHeader";
 
 export default function SystemAdvancedPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const [form] = Form.useForm();

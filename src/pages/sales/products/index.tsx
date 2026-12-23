@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Form, Input, InputNumber, Modal, Select, Space, Switch, Table, Tag, message } from "antd";
+import { App, Button, Form, Input, InputNumber, Modal, Select, Space, Switch, Table, Tag } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { PlusOutlined, SearchOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -66,6 +66,7 @@ const INITIAL_PRODUCTS: ProductItem[] = [
 ];
 
 export default function SalesProductsPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const [rows, setRows] = useState<ProductItem[]>(INITIAL_PRODUCTS);

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Descriptions, Drawer, Input, Segmented, Space, Table, Tag, message } from "antd";
+import { App, Button, Descriptions, Drawer, Input, Segmented, Space, Table, Tag } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { DownloadOutlined, SearchOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -80,6 +80,7 @@ const NEXT_STATUS: Partial<Record<OrderStatus, OrderStatus>> = {
 };
 
 export default function ConsoleOrdersPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const [rows, setRows] = useState<OrderRecord[]>(INITIAL_ORDERS);

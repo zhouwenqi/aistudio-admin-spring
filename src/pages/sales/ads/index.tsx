@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Form, Input, Modal, Select, Space, Switch, Table, message } from "antd";
+import { App, Button, Form, Input, Modal, Select, Space, Switch, Table } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { PlusOutlined, SearchOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -59,6 +59,7 @@ const INITIAL_ADS: AdPlacement[] = [
 ];
 
 export default function SalesAdsPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const [rows, setRows] = useState<AdPlacement[]>(INITIAL_ADS);

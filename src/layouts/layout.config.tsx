@@ -1,10 +1,10 @@
 import type { LayoutConfig } from "@adminui-dev/antd-layout";
 
 export const layoutConfig: LayoutConfig = {
-  theme: "dark",
-  skinName: "smokyPurple",
-  primaryColor: "#c82323",
-  colorLink: "#f87171",
+  theme: "light",
+  skinName: "mossWash",
+  primaryColor: "#3b694a",
+  colorLink: "#4f825e",
   layoutType: "leftMenu",
   splitMenu: false,
   asideBlur: true,
@@ -17,7 +17,7 @@ export const layoutConfig: LayoutConfig = {
   brandInfo: {
     name: "admin-spring",
     title: "Admin Spring",
-    logo: "/images/skins/crimson-orbit/app-logo-light.svg",
+    logo: "/images/skins/moss-wash/app-logo-light.webp",
   },
   userInfo: {
     uid: "Admin",

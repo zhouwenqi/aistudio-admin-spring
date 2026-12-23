@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Tag, Button, Divider, Space, theme, Popconfirm, message } from "antd";
+import { App, Tag, Button, Divider, Space, theme, Popconfirm } from "antd";
 import type { PopconfirmProps } from "antd";
 import {
   useAvatarPopover,
@@ -22,6 +22,9 @@ import {
 import WardenLogo from "./WardenLogo";
 import { useIntl } from "react-intl";
 import { useNavigate } from "react-router";
+import { useAuth } from "@/auth/AuthContext";
+import { hasRouteAccess } from "@/auth/routeAccess";
+import { routeHandleMap } from "@/routes";
 
 const { useToken } = theme;
 
@@ -67,11 +70,14 @@ interface BrandTeam {
 }
 
 function UserPopoverPanel() {
+  const { message } = App.useApp();
   const { token } = useToken();
   const { layoutConfig } = useConfigState();
   const { close } = useAvatarPopover();
+  const { user, logout } = useAuth();
   const navigate = useNavigate();
   const intl = useIntl();
+  const isZh = intl.locale.startsWith("zh");
   const { userInfo } = layoutConfig;
   const [cacheSize, setCacheSize] = useState("2.8G");
 
@@ -117,48 +123,60 @@ function UserPopoverPanel() {
     close?.();
   };
 
-  const confirmHandler: PopconfirmProps["onConfirm"] = () => {
+  const confirmHandler: PopconfirmProps["onConfirm"] = async () => {
     close?.();
-    navigate("/login");
+    await logout();
+    navigate("/login", { replace: true });
   };
+
+  const canAccess = (path: string) =>
+    hasRouteAccess(routeHandleMap.get(path), user).allowed;
 
   return (
     <div style={boxStyles}>
       <div style={titleStyles}>
         {faceElement}
         <div style={titleText}>
-          <span style={s1Style}>{userInfo.uid}</span>
-          <span style={s2Style}>{userInfo.title}</span>
+          <span style={s1Style}>{user ? user.realName || user.username : userInfo.uid}</span>
+          <span style={s2Style}>
+            {user ? `${isZh ? user.roleNameZh : user.roleNameEn} · ${user.username}` : userInfo.title}
+          </span>
         </div>
       </div>
       <Divider style={{ marginTop: "12px", marginBottom: "4px" }} />
-      <Button
-        onClick={() => navigateAndClose("/system/users")}
-        type="text"
-        block
-        icon={<UserOutlined />}
-        styles={{ root: btnRootStyle }}
-      >
-        {intl.formatMessage({ id: "profile.popover.profile" })}
-      </Button>
-      <Button
-        onClick={() => navigateAndClose("/console/messages")}
-        type="text"
-        block
-        icon={<AlertOutlined />}
-        styles={{ root: btnRootStyle }}
-      >
-        {intl.formatMessage({ id: "profile.popover.notice" })}
-      </Button>
-      <Button
-        onClick={() => navigateAndClose("/system/advanced")}
-        type="text"
-        block
-        icon={<GroupOutlined />}
-        styles={{ root: btnRootStyle }}
-      >
-        {intl.formatMessage({ id: "profile.popover.account" })}
-      </Button>
+      {canAccess("/system/users") ? (
+        <Button
+          onClick={() => navigateAndClose("/system/users")}
+          type="text"
+          block
+          icon={<UserOutlined />}
+          styles={{ root: btnRootStyle }}
+        >
+          {intl.formatMessage({ id: "profile.popover.profile" })}
+        </Button>
+      ) : null}
+      {canAccess("/console/messages") ? (
+        <Button
+          onClick={() => navigateAndClose("/console/messages")}
+          type="text"
+          block
+          icon={<AlertOutlined />}
+          styles={{ root: btnRootStyle }}
+        >
+          {intl.formatMessage({ id: "profile.popover.notice" })}
+        </Button>
+      ) : null}
+      {canAccess("/system/advanced") ? (
+        <Button
+          onClick={() => navigateAndClose("/system/advanced")}
+          type="text"
+          block
+          icon={<GroupOutlined />}
+          styles={{ root: btnRootStyle }}
+        >
+          {intl.formatMessage({ id: "profile.popover.account" })}
+        </Button>
+      ) : null}
       <Button
         onClick={onClearCache}
         type="text"
@@ -217,6 +235,7 @@ const btnContentStyle: React.CSSProperties = {
 };
 
 function BrandPopoverPanel() {
+  const { message } = App.useApp();
   const { close } = useBrandPopover();
   const { token } = useToken();
   const intl = useIntl();

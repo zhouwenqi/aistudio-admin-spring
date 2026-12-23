@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container, useConfigState } from "@adminui-dev/antd-layout";
-import { Button, Card, Col, Row, Segmented, Statistic, Table, message, theme } from "antd";
+import { App, Button, Card, Col, Row, Segmented, Statistic, Table, theme } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { CheckCircleOutlined, DownloadOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -41,6 +41,7 @@ const BATCHES_BY_PERIOD: Record<string, SettlementBatch[]> = {
 };
 
 export default function ConsolePaymentsPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const { token } = theme.useToken();

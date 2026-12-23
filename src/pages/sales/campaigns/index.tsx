@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Form, Input, Modal, Segmented, Space, Table, Tag, message } from "antd";
+import { App, Button, Form, Input, Modal, Segmented, Space, Table, Tag } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { PlusOutlined, SearchOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -61,6 +61,7 @@ const INITIAL_CAMPAIGNS: CampaignItem[] = [
 ];
 
 export default function SalesCampaignsPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const [rows, setRows] = useState<CampaignItem[]>(INITIAL_CAMPAIGNS);

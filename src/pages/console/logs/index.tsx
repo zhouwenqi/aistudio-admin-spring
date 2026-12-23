@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Descriptions, Drawer, Input, Select, Space, Table, Tag, message, theme } from "antd";
+import { App, Button, Descriptions, Drawer, Input, Select, Space, Table, Tag, theme } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { DownloadOutlined, ReloadOutlined, SearchOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -86,6 +86,7 @@ const LOG_DATA: LogEntry[] = [
 ];
 
 export default function ConsoleLogsPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const { token } = theme.useToken();

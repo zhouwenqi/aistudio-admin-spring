@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Container } from "@adminui-dev/antd-layout";
-import { Button, Drawer, Input, Segmented, Space, Table, Tag, Typography, message } from "antd";
+import { App, Button, Drawer, Input, Segmented, Space, Table, Tag, Typography } from "antd";
 import type { ColumnsType } from "antd/es/table";
 import { CheckOutlined, SearchOutlined } from "@ant-design/icons";
 import { useIntl } from "react-intl";
@@ -79,6 +79,7 @@ const INITIAL_MESSAGES: MessageRecord[] = [
 ];
 
 export default function ConsoleMessagesPage() {
+  const { message } = App.useApp();
   const intl = useIntl();
   const isZh = intl.locale.startsWith("zh");
   const [rows, setRows] = useState<MessageRecord[]>(INITIAL_MESSAGES);
