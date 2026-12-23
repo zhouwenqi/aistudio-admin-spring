@@ -31,7 +31,7 @@ const ImageBackground = () => {
           ...imgStyles,
           top: "0px",
           right: "0px",
-          width: xl ? "600px" : lg ? "490px" : "360px",
+          width: xl ? "540px" : lg ? "460px" : "320px",
           opacity: 0.92,
         }}
         src="/images/skins/moss-wash/top-right-bg.webp"
