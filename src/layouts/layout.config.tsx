@@ -2,9 +2,9 @@ import type { LayoutConfig } from "@adminui-dev/antd-layout";
 
 export const layoutConfig: LayoutConfig = {
   theme: "light",
-  skinName: "mossWash",
-  primaryColor: "#3b694a",
-  colorLink: "#4f825e",
+  skinName: "buttercupCat",
+  primaryColor: "#38271e",
+  colorLink: "#c07a14",
   layoutType: "leftMenu",
   splitMenu: false,
   asideBlur: true,
@@ -17,7 +17,7 @@ export const layoutConfig: LayoutConfig = {
   brandInfo: {
     name: "admin-spring",
     title: "Admin Spring",
-    logo: "/images/skins/moss-wash/app-logo-light.webp",
+    logo: "/images/skins/buttercup-cat/app-logo-light.webp",
   },
   userInfo: {
     uid: "Admin",

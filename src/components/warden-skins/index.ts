@@ -1,4 +1,5 @@
 import AutumnMaple from "./autumn-maple";
+import ButtercupCat from "./buttercup-cat";
 import CoolSummer from "./cool-summer";
 import CrimsonOrbit from "./crimson-orbit";
 import MidnightOwl from "./midnight-owl";
@@ -11,6 +12,7 @@ import VintageBrown from "./vintage-brown";
 import WinterFrost from "./winter-frost";
 
 export default [
+  ButtercupCat,
   MossWash,
   CrimsonOrbit,
   MidnightOwl,
